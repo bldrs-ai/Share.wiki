@@ -1,8 +1,12 @@
-Bldrs uses WebGL which has widespread support in all major browsers, both on desktop and mobile.
+Bldrs 3d models are displayed using WebGL, which has widespread support in all major browsers, both on desktop and mobile.
 
-As of Q4 2021 the full UI + 3d model loads and is interactive (albeit slow) on my Samsung J3 Star, which cost $140 in 2018.
+Current testing targets:
+* Browser: Chrome, Safari, Firefox, Brave
+* OS: OSX, Android, iOS
 
-It does have layout problems on probably any phone right now since we haven't yet done the work for multiple form factors.
+_(please add an issue if you can provide a missing config!)_
+
+It does have layout problems on all phones right now since we haven't yet done the work for multiple form factors.
 
 In general:
 
