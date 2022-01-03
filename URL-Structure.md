@@ -7,8 +7,8 @@ http://host/<app>/<view>/<object>
 which when fully expanded becomes:
 
 ```
-http://host/share/c/p/haus.ifc
-http://host/share/c/gh/buildrs/Share/main/public/haus.ifc
+http://host/share/v/p/haus.ifc
+http://host/share/v/gh/buildrs/Share/main/public/haus.ifc
 ```
 
 ## App
@@ -39,10 +39,10 @@ http://host/share/u/0/<view>/...
 Note, this could perhaps be a full email?  Like: /joe@example.com/
 
 ## View
-View (or verb) for now just CadView with **/c**:
+View (or verb) for now just CadView with **/v**:
 
 ```
-http://host/share/c/...
+http://host/share/v/...
 ```
 
 ## Object
@@ -52,7 +52,7 @@ Object can either be a project or remote reference.
 A reference to a file within the project is indicated with **/p** and then a local file path:
 
 ```
-http://host/share/c/p/haus.ifc
+http://host/share/v/p/haus.ifc
 ```
 
 Here, haus.ifc is in the root serving folder of the application on GitHub pages, i.e. /docs/haus.ifc.
@@ -61,20 +61,20 @@ Here, haus.ifc is in the root serving folder of the application on GitHub pages,
 For remote, for now just other GitHub files signaled with a **/gh** prefix:
 
 ```
-http://host/share/c/gh/...
+http://host/share/v/gh/...
 ```
 
 #### GitHub Repository paths
 GitHub repos are referenced by **organization** and **repository** name, followed by **branch and version** information and “public” for something.  To begin with we’ll just support public main branch.
 
 ```
-http://host/share/c/gh/<org>/<repo>/<branch>/<filename>
+http://host/share/v/gh/<org>/<repo>/<branch>/<filename>
 ```
 
 E.g.:
 
 ```
-http://host/share/c/gh/buildrs/Share/main/public/haus.ifc
+http://host/share/v/gh/buildrs/Share/main/public/haus.ifc
 ```
 
 The segment “buildrs/Share/main/public/haus.ifc” triggers an HTTP fetch to:
