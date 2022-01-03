@@ -1,4 +1,3 @@
-# URL Structure
 We adopt a URL structure similar to Google Apps URL structure:
 
 ```
