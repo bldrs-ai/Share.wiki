@@ -8,7 +8,7 @@ which when fully expanded becomes:
 
 ```
 http://host/share/c/p/haus.ifc
-http://host/share/v/gh/buildrs/Share/main/public/haus.ifc
+http://host/share/c/gh/buildrs/Share/main/public/haus.ifc
 ```
 
 ## App
@@ -74,7 +74,7 @@ http://host/share/c/gh/<org>/<repo>/<branch>/<filename>
 E.g.:
 
 ```
-http://host/share/v/gh/buildrs/Share/main/public/haus.ifc
+http://host/share/c/gh/buildrs/Share/main/public/haus.ifc
 ```
 
 The segment “buildrs/Share/main/public/haus.ifc” triggers an HTTP fetch to:
