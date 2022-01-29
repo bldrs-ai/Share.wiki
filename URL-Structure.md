@@ -1,7 +1,7 @@
 We adopt a URL structure similar to Google Apps URL structure:
 
 ```
-http://host/<app>/<view>/<object>
+http://host/<app>/<view>/<model>
 ```
 
 which when fully expanded becomes:
@@ -45,8 +45,8 @@ View (or verb) for now just CadView with **/v**:
 http://host/share/v/...
 ```
 
-## Object
-Object can either be a project or remote reference.
+## Model
+Model can either be a model in the current repository or a remote reference.
 
 ### Project
 A reference to a file within the project is indicated with **/p** and then a local file path:
