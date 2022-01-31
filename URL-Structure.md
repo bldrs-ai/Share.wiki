@@ -82,3 +82,17 @@ The segment “buildrs/Share/main/public/haus.ifc” triggers an HTTP fetch to:
 ```
 http://raw.githubusercontent.com/buildrs/Share/main/public/haus.ifc
 ```
+
+### Model Paths
+IFC models have nested structure, with unique IDs for each element in a hierarchy.  For example:
+
+https://pablo-mayrgundter.github.io/Share/share/v/p/tinyhouse.ifc/84/103/138/160/93485
+
+This identifies the slab of this building.
+
+#### Model Paths, UUID option
+IFC ids are unique but may change over time if the exporting tool re-encodes the file.
+
+So it may be more reliable to use UUIDs for the node, so instead of a path, the URL above might be:
+
+https://pablo-mayrgundter.github.io/Share/share/v/p/tinyhouse.ifc/00000-191239-AFEBC911-132E234A
