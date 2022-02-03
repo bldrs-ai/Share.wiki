@@ -86,7 +86,11 @@ http://raw.githubusercontent.com/buildrs/Share/main/public/haus.ifc
 ### Model Paths
 IFC models have nested structure, with unique IDs for each element in a hierarchy.  For example:
 
+```
 https://pablo-mayrgundter.github.io/Share/share/v/p/tinyhouse.ifc/84/103/138/160/93485
+```
+
+We will call the section '/84/103/138/160/93485' the *Element Path* for IFC files.
 
 This identifies the slab of this building.
 
@@ -95,4 +99,6 @@ IFC ids are unique but may change over time if the exporting tool re-encodes the
 
 So it may be more reliable to use UUIDs for the node, so instead of a path, the URL above might be:
 
+```
 https://pablo-mayrgundter.github.io/Share/share/v/p/tinyhouse.ifc/00000-191239-AFEBC911-132E234A
+```
