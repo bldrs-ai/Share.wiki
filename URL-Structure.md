@@ -7,8 +7,8 @@ http://host/<app>/<view>/<model>
 which when fully expanded becomes:
 
 ```
-http://host/share/v/p/haus.ifc
-http://host/share/v/gh/buildrs/Share/main/public/haus.ifc
+http://host/share/v/p/index.ifc
+http://host/share/v/gh/buildrs/Share/main/public/index.ifc
 ```
 
 ## App
@@ -52,7 +52,7 @@ Model can either be a model in the current repository or a remote reference.
 A reference to a file within the project is indicated with **/p** and then a local file path:
 
 ```
-http://host/share/v/p/haus.ifc
+http://host/share/v/p/index.ifc
 ```
 
 Here, haus.ifc is in the root serving folder of the application on GitHub pages, i.e. /docs/haus.ifc.
@@ -74,20 +74,20 @@ http://host/share/v/gh/<org>/<repo>/<branch>/<filename>
 E.g.:
 
 ```
-http://host/share/v/gh/buildrs/Share/main/public/haus.ifc
+http://host/share/v/gh/buildrs/Share/main/public/index.ifc
 ```
 
-The segment “buildrs/Share/main/public/haus.ifc” triggers an HTTP fetch to:
+The segment “buildrs/Share/main/public/index.ifc” triggers an HTTP fetch to:
 
 ```
-http://raw.githubusercontent.com/buildrs/Share/main/public/haus.ifc
+http://raw.githubusercontent.com/buildrs/Share/main/public/index.ifc
 ```
 
 ### Model Paths
 IFC models have nested structure, with unique IDs for each element in a hierarchy.  For example:
 
 ```
-https://host/share/v/p/tinyhouse.ifc/84/103/138/160/93485
+https://host/share/v/p/index.ifc/84/103/138/160/93485
 ```
 
 We will call the section '/84/103/138/160/93485' the *Element Path* for IFC files.
@@ -100,5 +100,13 @@ IFC ids are unique but may change over time if the exporting tool re-encodes the
 So it may be more reliable to use UUIDs for the node, so instead of a path, the URL above might be:
 
 ```
-https://host/share/v/p/tinyhouse.ifc/00000-191239-AFEBC911-132E234A
+https://host/share/v/p/index.ifc/00000-191239-AFEBC911-132E234A
+```
+
+# Search
+Search params are anchored on a model or element path:
+
+```
+https://host/share/v/p/index.ifc?q=wall
+https://host/share/v/p/index.ifc/84/103?q=wall
 ```
