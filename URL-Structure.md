@@ -4,7 +4,7 @@ We adopt a URL structure similar to Google Apps URL structure:
 http://host/<app>/<view>/<model>
 ```
 
-which when fully expanded becomes:
+Here are some examples for the current site, with app='share', view='v' and model='p/index.ifc' or its GitHub equivalent:
 
 ```
 http://host/share/v/p/index.ifc
@@ -83,16 +83,26 @@ The segment “buildrs/Share/main/public/index.ifc” triggers an HTTP fetch to:
 http://raw.githubusercontent.com/buildrs/Share/main/public/index.ifc
 ```
 
-## Model Paths
-IFC models have nested structure, with unique IDs for each element in a hierarchy.  For example:
+## Element Reference
+Elements in IFC models are have unique IDs for each element in the building.  Adding an ID to the model gives an *Element Reference*.
 
 ```
-https://host/share/v/p/index.ifc/84/103/138/160/93485
+https://host/share/v/p/index.ifc/84
 ```
 
-We will call the section '/84/103/138/160/93485' the *Element Path* for IFC files.
+## Element Path
+Appending a sequence of Element IDs to the model path gives an *Element Path*.
 
-This identifies the slab of this building.
+```
+https://host/share/v/p/index.ifc/84/103/138/160
+```
+
+Note, the path is purely navigational, showing containment structure of each element with its parent and children.  Meaning, the following two paths are equivalent *Element References*, but the first URL shows the a:
+
+```
+https://host/share/v/p/index.ifc/84/103/138/160
+https://host/share/v/p/index.ifc/160
+```
 
 ### Model Paths, UUID option
 IFC ids are unique but may change over time if the exporting tool re-encodes the file.
