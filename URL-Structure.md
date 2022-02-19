@@ -1,14 +1,14 @@
 We adopt a URL structure similar to Google Apps URL structure:
 
 ```
-http://host/<app>/<view>/<model>
+http://<host>/<app>/<view>/<model>
 ```
 
-Here are some examples for the current site, with app='share', view='v' and model='p/index.ifc' or its GitHub equivalent:
+Here are some examples for the current host='bldrs.ai', with app='share', view='v' and model='p/index.ifc' or its GitHub equivalent:
 
 ```
-http://host/share/v/p/index.ifc
-http://host/share/v/gh/buildrs/Share/main/public/index.ifc
+http://bldrs.ai/share/v/p/index.ifc
+http://bldrs.ai/share/v/gh/buildrs/Share/main/public/index.ifc
 ```
 
 # App
