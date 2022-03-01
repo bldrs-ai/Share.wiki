@@ -1,4 +1,4 @@
-We use (Google Style Guide)[https://google.github.io/styleguide/] with the following customizations.
+We use [Google Style Guide](https://google.github.io/styleguide/) with the following customizations.
 
 # Syntax
 
