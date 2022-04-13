@@ -15,5 +15,5 @@ How to open models hosted on GitHub using URL:
 4. Paste the link into the BLDRS search bar
 <img width="1298" alt="image" src="https://user-images.githubusercontent.com/3433606/163226639-c73b9f32-3c7e-4a06-af41-e69ebf682df2.png">
 
-5. Model is Open
+5. BLDRS URL points to the GitHub model
 <img width="1293" alt="image" src="https://user-images.githubusercontent.com/3433606/163226798-6cab1bb8-0a04-4aea-9de2-8c1cd7661404.png">
