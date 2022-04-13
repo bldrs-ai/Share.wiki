@@ -5,7 +5,7 @@ We can't imagine a future where building the rest of the world hasn't been trans
 One of the fundamental collaborative workflows used by the tech industry is enabled by git. 
 It allows distribute teams of software engineers to work simultaneously on complex projects.
 
-In order for the building industry to take full advantage of the git workflows, we need to rethink the way BIM models are hosted and accessed. 
+In order for the building industry to take full advantage of the git workflows, the way BIM models are hosted and accessed needs to be rethought and redesigned. 
 
 We believe GitHub can provide a foundation for the new BIM ecosystem.
 
