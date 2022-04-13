@@ -2,7 +2,7 @@ The Architecture, Engineering, and Construction industries are trying to face ch
 Meanwhile, a new dynamic has propelled the Tech industry: online, collaborative, open development. 
 We can't imagine a future where building the rest of the world hasn't been transformed by these new ways of working.
 
-One of the fundamental collaborative workflows used by the Tech industry is enabled by git. 
+One of the fundamental collaborative workflows used by the tech industry is enabled by git. 
 It allows distribute teams of software engineers to work simultaneously on complex projects.
 
 In order for the building industry to take full advantage of the git workflows, we need to rethink the way BIM models are hosted and accessed. 
