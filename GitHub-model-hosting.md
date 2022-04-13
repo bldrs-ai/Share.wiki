@@ -9,9 +9,7 @@ In order for the building industry to take full advantage of the git workflows, 
 
 We believe GitHub can provide a foundation for the new BIM ecosystem.
 
-If you are a new git, it will quickly become familiar after several iterations. 
-
-The first step is to create an account on GitHub:
+If you are a new git, the first step is to create an account on GitHub:
 1. Navigate to https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home
 2. Go through the sign-up process
 
