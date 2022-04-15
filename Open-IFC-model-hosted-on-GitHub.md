@@ -2,7 +2,9 @@ How to open models hosted on GitHub using URL:
 
 ***
 
-Model URL format: https://github.com/{Organization}/{Repository}/blob/{branch}/{filename} or 
+Model URL format: 
+/n
+https://github.com/{Organization}/{Repository}/blob/{branch}/{filename}
 https://raw.githubusercontent.com/{Organization}/{Repository}/{branch}/{filename} 
 
 1. Navigate to GitHub repository, for example [here](https://github.com/Swiss-Property-AG/Portfolio)
