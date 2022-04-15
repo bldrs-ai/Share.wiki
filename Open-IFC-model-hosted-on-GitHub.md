@@ -20,4 +20,6 @@ How to open models hosted on GitHub using URL:
 
 
 More information about hosting BIM Models on GitHub:
+***
+
 https://github.com/bldrs-ai/Share/wiki/GitHub-model-hosting
