@@ -18,8 +18,7 @@ How to open models hosted on GitHub using URL:
 5. BLDRS URL points to the GitHub model, for example [here](https://bldrs.ai/share/v/gh/Swiss-Property-AG/Portfolio/main/EISVOGEL.ifc)
 <img width="1293" alt="image" src="https://user-images.githubusercontent.com/3433606/163226798-6cab1bb8-0a04-4aea-9de2-8c1cd7661404.png">
 
-
-More information about hosting BIM Models on GitHub:
 ***
 
+More information about hosting BIM Models on GitHub:
 https://github.com/bldrs-ai/Share/wiki/GitHub-model-hosting
