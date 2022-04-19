@@ -14,7 +14,7 @@ https://raw.githubusercontent.com/{Organization}/{Repository}/{branch}/{filename
 <img width="1290" alt="image" src="https://user-images.githubusercontent.com/3433606/163226585-5574c7f2-fc7f-48af-bd1d-cdd5901c65d4.png">
 
 
-3. Copy the link
+3. Copy the link, e.g.: https://github.com/Swiss-Property-AG/Portfolio/blob/main/EISVOGEL.ifc
 <img width="1292" alt="image" src="https://user-images.githubusercontent.com/3433606/163226612-8ccffcf5-47d3-4c28-a9f8-9d69cbceee4b.png">
 
 
