@@ -9,6 +9,8 @@ The 3D viewer for IFC is [IFC.js](https://ifcjs.github.io/info/).
 
 Authentication is handled via integrated with [Auth0](http://auth0.com).
 
+We store settings in [HTTP cookies](https://en.wikipedia.org/wiki/HTTP_cookie), and use [Google Analytics](https://analytics.google.com/analytics/web/) to anonymously measure usage and effectiveness of the tool and track country of origin and demographic cohort to better understand user and market interest.
+
 # Development
 We test with [Jest](https://jestjs.io/), lint with [eslint](https://eslint.org/), build with [esbuild](https://esbuild.github.io/).
 
