@@ -1,15 +1,25 @@
 We adopt a URL structure similar to Google Apps URL structure:
-
 ```
-http://<host>/<app>/<view>/<model>
+  http://<host>/<app>/<view>/<model>
 ```
 
 Here are some examples for the current host='bldrs.ai', with app='share', view='v' and model='p/index.ifc' or its GitHub equivalent:
 
 ```
-http://bldrs.ai/share/v/p/index.ifc
-http://bldrs.ai/share/v/gh/buildrs/Share/main/public/index.ifc
+  http://bldrs.ai/share/v/p/index.ifc
 ```
+
+When the user first visits:
+```
+  http://bldrs.ai
+```
+
+they are automatically navigated to the project logo:
+```
+  https://bldrs.ai/share/v/p/index.ifc#c:-111.37,14.94,90.63,-43.48,15.73,-4.34
+```
+
+If the path refers to an IFC file the IFC.js loader is used to load the file path and display it.
 
 # App
 App is **share**:
