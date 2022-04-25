@@ -1,4 +1,5 @@
 How to open models hosted on GitHub using URL:
+If you do not have a GitHub Account please read the [Introduction](https://github.com/bldrs-ai/Share/wiki/GitHub-model-hosting) 
 
 ***
 
