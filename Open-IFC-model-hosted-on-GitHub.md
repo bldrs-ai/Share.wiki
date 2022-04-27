@@ -22,10 +22,10 @@ Instructions: <br />
 
 
 4. Paste the link into the BLDRS search bar
-<img width="1298" alt="image" src="https://user-images.githubusercontent.com/3433606/163226639-c73b9f32-3c7e-4a06-af41-e69ebf682df2.png">
+<img width="1190" alt="image" src="https://user-images.githubusercontent.com/2480879/165621583-b257156a-824a-4726-affa-fc12b4f1f16c.png">
 
 5. BLDRS URL points to the GitHub model, for example [here](https://bldrs.ai/share/v/gh/Swiss-Property-AG/Portfolio/main/EISVOGEL.ifc)
-<img width="1293" alt="image" src="https://user-images.githubusercontent.com/3433606/163226798-6cab1bb8-0a04-4aea-9de2-8c1cd7661404.png">
+<img width="1193" alt="image" src="https://user-images.githubusercontent.com/2480879/165621827-a76f29a3-9ce7-4b16-9c99-584af1f6ecd9.png">
 
 ***
 
