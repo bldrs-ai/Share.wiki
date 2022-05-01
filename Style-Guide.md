@@ -18,6 +18,10 @@ import Ours1 from './relative/path' // no .js or .jsx
 import { ours2 } from './foo'
 import svg, css, etc.
 ```
+
+### Functions
+Top-level exported functions should use function keyword.  This was adopted early on to fix a problem (I don't remember what - Pablo), and is just the default for the project now.  We are open to revisiting this as a wholistic change.
+
 ### Icons
 Import icons with 'Icon' suffix:
 ```
