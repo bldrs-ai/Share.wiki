@@ -47,3 +47,21 @@ Quick reference for how to merge from upstream into your fork:
 > git merge upstream/main --no-commit
 # then review the changes and proceed creating a commit and PR as usual
 ```
+
+# Apple M1
+We've found that some of our library dependencies need special setup to support development on Apple's new M1 chip.
+
+## Canvas
+A few of our deps need canvas, which has lagging support for M1.  The workaround is to use an emulated node (Rosetta mode).  Node v14 isn't built for M1, so it only runs in emulated mode and is fine.  Node v16 and v18 are native, which causes Canvas to try and fail to use its custom build.  You'll see this in our ```yarn test``` target.
+
+To install node v16 in emulated/Rosetta mode, you'll need to install it from a Rosetta shell; here we're using the default system Terminal, which help leave your normal shell (like iTerm) alone:
+
+1. nvm uninstall 16
+2. go to finder->applications->utilities
+3. right click on terminal, go to "get info"
+4. check the "open using rosetta" box
+5. double click on terminal to get a shell
+6. nvm install 16
+7. close shell
+
+Now ```yarn install && yarn test``` should work.
