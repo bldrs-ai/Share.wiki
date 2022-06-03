@@ -21,3 +21,6 @@ The code and issue tracking are at https://github.com/bldrs-ai/Share.  The websi
 ## URL Structure
 
 See the full [URL-Structure](https://github.com/bldrs-ai/Share/wiki/URL-Structure) specification.
+
+## Privacy
+See [Share: Privacy Design](https://docs.google.com/document/d/1JnX7D9cIXdlBd1LfWi3PW9wBAPeNI4tIlI_FVkELCS4/edit#)
