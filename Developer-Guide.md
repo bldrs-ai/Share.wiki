@@ -30,11 +30,10 @@ A good pull request will be:
  - Clear: Well-factored, commented, no debugging, etc.
  - [Good commit messages](https://cbea.ms/git-commit/). "a commit message shows whether a developer is a good collaborator"
  - Tested: focused and clear unit tests.
- - Demonstrated: a link to a live demo of your PR hosted at your fork's GitHub pages.
+ - Demonstrated: a link to a live demo of your PR.
 
 # Live Demos
-
-For GitHub Pages demos, see [choosing-a-publishing-source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#choosing-a-publishing-source).  Point your Pages to the fork's /docs directory, which is where yarn build outputs to.
+We now have this mostly automated with a GitHub action that deploys your PR to the (Bldrs Netlify instance)[https://app.netlify.com/sites/bldrs-share/deploys?filter=deploy+previews].
 
 # Fork & Branch Strategy
 To contribute, we suggest a variant of [fork and and branch](https://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/).
