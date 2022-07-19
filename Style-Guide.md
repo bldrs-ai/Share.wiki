@@ -1,32 +1,26 @@
-We use [Google Style Guide](https://google.github.io/styleguide/) with the following customizations.
+We use [Google Style Guide](https://google.github.io/styleguide/) and eslint for automatic enforcement during checkin.  See the [Bldrs .eslintrc.js config](https://github.com/bldrs-ai/Share/blob/main/.eslintrc.js) for details.
 
-# Syntax
+# Additional Rules
+We prefer to use eslint for all of our style rules, but this is a work in progress.  Here are rules that aren't captured by our eslint config.  
 
 ## File layout
-- Double line between top-level defs, e.g. between import and first function
 - Default export should be first after import
+- Classes and most important functions should be sorted to top of file.
 
 ### Imports
-- remove semi-colons from imports
-- move {} imports after default imports
-- group imports by section..
 ```
 import NpmLib from 'NpmLib'
-import { item } from 'OtherNpmLib'
+import {item} from 'OtherNpmLib'
 import LowerPriority from '@mui' // self-hosted 
 import Ours1 from './relative/path' // no .js or .jsx
-import { ours2 } from './foo'
-import svg, css, etc.
+import {ours2} from './foo'
+import ShareCss from '../assets/Share.css' // CSS, then SVG, last
+import ShareIcon from '../assets/2D_Icons/Share.svg'
 ```
 
 ### Functions
 Top-level exported functions should use function keyword.  This was adopted early on to fix a problem (I don't remember what - Pablo), and is just the default for the project now.  We are open to revisiting this as a wholistic change.
 
-### Icons
-Import icons with 'Icon' suffix:
-```
-import ShareIcon from '../assets/2D_Icons/Share.svg'
-```
 
 ### Styles
 - Move useStyles to end of file
