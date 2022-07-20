@@ -68,7 +68,7 @@ A good pull request will be:
  - Demonstrated: a link to a live demo of your PR.
 
 ## Live Demos
-We now have this mostly automated with a GitHub action that deploys your PR to the (Bldrs Netlify instance)[https://app.netlify.com/sites/bldrs-share/deploys?filter=deploy+previews].
+We now have this mostly automated with a GitHub action that deploys your PR to the [Bldrs Netlify instance](https://app.netlify.com/sites/bldrs-share/deploys?filter=deploy+previews).
 
 
 ## Merging with Upstream
