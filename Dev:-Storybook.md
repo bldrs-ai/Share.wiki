@@ -1,4 +1,4 @@
-This project uses [Storybook](https://storybook.js.org) for the cataloging, design, and development of its React components.
+Share is beginning (Jul 2022) to use [Storybook](https://storybook.js.org) for the cataloging, design, and development of its React components.
 
 Using Storybook, you will be able to view components and interact with them (through modifying available properties).
 
