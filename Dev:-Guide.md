@@ -61,11 +61,18 @@ https://&lt;your site&gt;/share/v/p/index.ifc
 # Pull Requests
 
 A good pull request will be:
- - Focused: one logical/wholistic change.  Less is more.
+ - Focused: one logical/holistic change.  Less is more.
  - Clear: Well-factored, commented, no debugging, etc.
  - [Good commit messages](https://cbea.ms/git-commit/). "a commit message shows whether a developer is a good collaborator"
- - Tested: focused and clear unit tests.
+ - Tested: focused and clear unit tests that exercise the key changes in your PR.
  - Demonstrated: a link to a live demo of your PR.
+
+## Code Reviews
+Once you send your PR, we'll review and get back to you with suggestions or approval.
+
+Please address all open comments and let the reviewer close them as resolved.  Then let us know the PR is ready for another look with a new comment like "Everything addressed.  Please take another look" or simply "PTAL".
+
+Once approval is given, the author should merge if they have rights on the repo.  If not, the reviewer will merge.
 
 ## Live Demos
 We now have this mostly automated with a GitHub action that deploys your PR to the [Bldrs Netlify instance](https://app.netlify.com/sites/bldrs-share/deploys?filter=deploy+previews).
