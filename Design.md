@@ -30,6 +30,7 @@ See [Share: Privacy Design](https://docs.google.com/document/d/1JnX7D9cIXdlBd1Lf
 We inspect the URL in src/BaseRoutes and src/ShareRoutes.  If it matches an *.ifc from the project or somewhere on github, we load src/Containers/CadView with its path
 
 CadView then has a bunch of react hooks to setup UI components and loads the scene with IFCjs:
+
 https://github.com/bldrs-ai/Share/blob/main/src/Containers/CadView.jsx#L113
 
 https://github.com/bldrs-ai/Share/blob/main/src/Containers/CadView.jsx#L146
