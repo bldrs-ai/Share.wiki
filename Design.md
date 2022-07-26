@@ -31,12 +31,12 @@ We inspect the URL in src/BaseRoutes and src/ShareRoutes.  If it matches an *.if
 
 CadView then has a bunch of react hooks to setup UI components and loads the scene with IFCjs:
 
-https://github.com/bldrs-ai/Share/blob/main/src/Containers/CadView.jsx#L113
+https://github.com/bldrs-ai/Share/blob/2d23baf/src/Containers/CadView.jsx#L113
 
-https://github.com/bldrs-ai/Share/blob/main/src/Containers/CadView.jsx#L146
+https://github.com/bldrs-ai/Share/blob/2d23baf/src/Containers/CadView.jsx#L146
 
 The call to IFC.js is here:
-https://github.com/bldrs-ai/Share/blob/main/src/Containers/CadView.jsx#L159
+https://github.com/bldrs-ai/Share/blob/2d23baf/src/Containers/CadView.jsx#L159
 
 and setting up some click listeners here:
-https://github.com/bldrs-ai/Share/blob/main/src/Containers/CadView.jsx#L228
+https://github.com/bldrs-ai/Share/blob/2d23baf/src/Containers/CadView.jsx#L228
