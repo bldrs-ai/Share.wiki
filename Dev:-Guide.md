@@ -39,6 +39,17 @@ At the time of posting, this was in sync with:
 # Now open your browser to http://localhost:8080/
 ```
 
+## Package Scripts
+- ```yarn build``` is now an alias for yarn build-share
+- ```yarn build-share``` rebuilds the docs folder and builds share into it
+- ```yarn build-storybook``` assumes the docs folder is exists and just builds storybook into it (at docs/sb)
+- ```yarn build-all``` alias for yarn build-share && yarn build-storybook
+- ```yarn serve``` serves Share, including with hot reloading
+- ```yarn serve-storybook``` serves SB, with hot reloading
+- ```yarn test``` runs unit tests (jest test runner)
+- ```yarn lint``` runs lint (eslint)
+- ```yarn precommit``` alias for yarn test && yarn lint, but must run without error for commits to succeed.
+
 ## Build & Include IFC files to publish
 Build the static serving directory, including any of your IFC files
 
