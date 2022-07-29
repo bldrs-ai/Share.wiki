@@ -40,11 +40,12 @@ At the time of posting, this was in sync with:
 ```
 
 ## Package Scripts
-- ```yarn build``` is now an alias for yarn build-share
+- ```yarn build``` alias for yarn build of docs, share, storybook
+- ```yarn build-docs``` rebuilds the docs folder and builds share into it
 - ```yarn build-share``` rebuilds the docs folder and builds share into it
 - ```yarn build-storybook``` assumes the docs folder is exists and just builds storybook into it (at docs/sb)
-- ```yarn build-all``` alias for yarn build-share && yarn build-storybook
-- ```yarn serve``` serves Share, including with hot reloading
+- ```yarn serve``` alias for yarn serve-share
+- ```yarn serve-share``` serves Share, including with hot reloading
 - ```yarn serve-storybook``` serves SB, with hot reloading
 - ```yarn test``` runs unit tests (jest test runner)
 - ```yarn lint``` runs lint (eslint)
