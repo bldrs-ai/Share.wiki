@@ -25,6 +25,13 @@ See the full [URL-Structure](https://github.com/bldrs-ai/Share/wiki/URL-Structur
 ## Privacy
 See [Share: Privacy Design](https://docs.google.com/document/d/1JnX7D9cIXdlBd1LfWi3PW9wBAPeNI4tIlI_FVkELCS4/edit#)
 
+## Authentication
+Bldrs is evaluating [Auth0](https://auth0.com/) for third-party auth to GitHub and possibly other providers like Google, DropBox, etc..
+
+There is a draft PR #242 testing the integration.
+
+We are seeing the issues described in [auth0-spa-js FAQ](https://github.com/auth0/auth0-spa-js/blob/master/FAQ.md), namely that refreshing the page in Safari and Brave loses the authentication, but still works in Chrome.  This suggests we'll need to use one of the suggested workarounds there.
+
 # Code Walks
 ## IFC Scene Load
 The URL handling and IFC scene loading process supports permalinks, which is a little complicated since we intend to support a complex URL structure while preserving backward compatibility of the permalinks.
