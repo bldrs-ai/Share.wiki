@@ -6,7 +6,25 @@ User feedback -> summarized requirements -> product reqs -> product screens -> G
 
 Some docs from early in the cycle will be on our GDocs instance and published as they move from drafts to finalized specs.  Check out the #design channel on our Discord for these.
 
-# Fork & Branch Strategy
+# Issues & Projects
+
+We're using GitHub [issues](https://github.com/bldrs-ai/Share/issues) and [projects](https://github.com/orgs/bldrs-ai/projects?query=is%3Aopen&type=new) to track work and communicate priorities.  We're still figuring out how to use Projects effectively.  In the meantime, the issues are the source of truth and Projects are used mainly for organization and views of issues.
+
+A good issue will be:
+ - Focused: one logical/holistic change.  Less is more.
+ - Clear: Write a good description that describes the context, goal and next steps.
+ - Demonstrated: Screens or examples for comparison help a lot.
+
+## Issue Lifecycle
+ 1) Creator is responsible for status, unless there's an assignee.  Creator closes issue, just like PR.
+ 2) Leave assignee open unless you self-assign or have checked with the assignee that they're ready for new work.
+ 3) Always set **labels** and **Projects**.
+ 4) Prefer issues to ask about or update status.  Discord and email comms are lower priority.
+ 5) Creator closes issue, just like PR.  Include a good description for why the issue was closed, including PR # or duplicate issue #.
+
+# Contributing Code
+
+## Fork & Branch Strategy
 To contribute, we suggest a variant of [fork and and branch](https://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/).
 
 We work in branches on our own forks and then send PRs to this repo on the [main] branch.  This repo's main branch is referred to as "upstream/main" when you're working from up a fork.  If you forked on GitHub, this naming should be done automatically.  Otherwise, you'll need to setup your clone to track this repo as "upstream".
@@ -32,7 +50,7 @@ At the time of posting, this was in sync with:
 
 <img width="681" alt="image" src="https://user-images.githubusercontent.com/2480879/170032473-e82ae8db-41af-43c8-8196-9118bd5c99ae.png">
 
-# Setup
+# Setup & Package Scripts
 ```
 > yarn install
 > yarn serve
