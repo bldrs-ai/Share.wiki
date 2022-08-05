@@ -97,8 +97,15 @@ A good pull request will be:
  - Tested: focused and clear unit tests that exercise the key changes in your PR.
  - Demonstrated: a link to a live demo of your PR.
 
+## Draft PRs
+If the PR is a work-in-progress, open it as a Draft.  Drafts may have debugging code enabled, tests disabled, etc..
+
+Please keep PRs in draft until code is ready to be committed.  This means debugging code removed, tests re-enabled, etc..
+
 ## Code Reviews
-Once you send your PR, we'll review and get back to you with suggestions or approval.
+The author should consider the code fully ready to be committed when a review is requested.
+
+Once you send your PR or switch from draft to in Review, we'll get back to you with suggestions or approval.
 
 Please address all open comments and let the reviewer close them as resolved.  Then let us know the PR is ready for another look with a new comment like "Everything addressed.  Please take another look" or simply "PTAL".
 
