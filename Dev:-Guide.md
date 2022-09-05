@@ -58,8 +58,7 @@ At the time of posting, this was in sync with:
 ```
 
 ## Package Scripts
-- ```yarn build``` alias for yarn build of docs, share, storybook
-- ```yarn build-docs``` rebuilds the docs folder and builds share into it
+- ```yarn build``` alias for yarn build of share, storybook
 - ```yarn build-share``` rebuilds the docs folder and builds share into it
 - ```yarn build-storybook``` assumes the docs folder is exists and just builds storybook into it (at docs/sb)
 - ```yarn serve``` alias for yarn serve-share
