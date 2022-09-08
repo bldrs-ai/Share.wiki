@@ -110,6 +110,8 @@ Please address all open comments and let the reviewer close them as resolved.  T
 
 Once approval is given, the author should merge if they have rights on the repo.  If not, the reviewer will merge.
 
+Changes after Approval are not allowed.  There is an exception for removing debug logging or cleaning up comments.
+
 ## Live Demos
 We now have this mostly automated with a GitHub action that deploys your PR to the [Bldrs Netlify instance](https://app.netlify.com/sites/bldrs-share/deploys?filter=deploy+previews).
 
