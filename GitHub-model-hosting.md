@@ -1,7 +1,7 @@
 You can access your models in Share by following these steps:
 
 1. Upload your model to a public repository on GitHub
-2. Browse to your model's page in GitHub
+2. Browse to your model's page in GitHub (detailed instructions [here](https://github.com/bldrs-ai/Share/wiki/Open-IFC-model-hosted-on-GitHub))
 3. Copy/paste the URL for it into the search bar of Share (e.g. at http://bldrs.ai)
 
 It should load and work like any other model.
