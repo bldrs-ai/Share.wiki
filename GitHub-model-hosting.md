@@ -6,16 +6,6 @@ You can access your models in Share by following these steps:
 
 It should load and work like any other model.
 
-# Comments
-If you'd like to make comments on it, open GitHub issues in the same repository and paste in links to your model, e.g. with different camera views, cut planes, etc..
-
-# Motivation
-One of the main collaborative workflows used by the tech industry is enabled by git.  It allows distributed teams of software engineers to work simultaneously on complex projects.
-
-In order for the building industry to take full advantage of the git workflows, the way BIM models are hosted and accessed needs to be rethought and redesigned.
-
-We believe git can provide a foundation for the new BIM ecosystem.
-
 # First Time
 If you are a new git, the first step is to create an account on GitHub:
 1. Navigate to https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home
@@ -28,3 +18,13 @@ Once the account is created follow these steps to host the model:
 
 # Simple in-app upload is planned
 We plan to support file upload.  The work will happen after versioning is better supported, which is being tracked [here](https://github.com/bldrs-ai/Share/issues/57).
+
+# Comments
+If you'd like to make comments on it, open GitHub issues in the same repository and paste in links to your model, e.g. with different camera views, cut planes, etc..
+
+# Motivation
+One of the main collaborative workflows used by the tech industry is enabled by git.  It allows distributed teams of software engineers to work simultaneously on complex projects.
+
+In order for the building industry to take full advantage of the git workflows, the way BIM models are hosted and accessed needs to be rethought and redesigned.
+
+We believe git can provide a foundation for the new BIM ecosystem.
