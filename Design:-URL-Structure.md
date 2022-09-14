@@ -132,7 +132,7 @@ https://host/share/v/p/index.ifc/84/103?q=wall
 ```
 
 # Embedded Application Tokens
-Share is being developed to host embedded applications via iframe (TODO(pablo): new page).
+Share is being developed to host [embedded applications](https://github.com/bldrs-ai/Share/wiki/Design:-Apps) via library and iframe.
 
 ## Application State Tokens
 Embedded applications should use a State Token to refer to their state.  State Tokens are required for *Cross-session persistence*.
