@@ -31,3 +31,8 @@ In this option, the Author develops their app in their own repo, and packages it
 
 ## Embedded iframe
 In this option, the Author develops their app and Share embeds it inside an iframe.  
+
+### With Modules hosted in Share
+This method is identical to Library Components except for the process model.  IFrames are isolated from the container page must pass state via the iFrame API discussed above.
+
+  - Ideal for: Complex apps.
