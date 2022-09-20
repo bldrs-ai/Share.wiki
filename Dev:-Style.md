@@ -12,7 +12,8 @@ We prefer to use eslint for all of our style rules, but this is a work in progre
 import NpmLib from 'NpmLib'
 import {item} from 'OtherNpmLib'
 import LowerPriority from '@mui' // self-hosted 
-import Ours1 from './relative/path' // no .js or .jsx
+import OursOtherPackage from '../../up/here.jsx'
+import OursThisPackage from './relative/path' // no .js or .jsx
 import {ours2} from './foo'
 import ShareCss from '../assets/Share.css' // CSS, then SVG, last
 import ShareIcon from '../assets/2D_Icons/Share.svg'
