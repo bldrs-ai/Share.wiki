@@ -8,6 +8,17 @@ We prefer to use eslint for all of our style rules, but this is a work in progre
 - Classes and most important functions should be sorted to top of file.
 
 ### Imports
+Import sort algorithm:
+  1. Most remote to most local
+     1. Node
+     2. self-hosted node, i.e. '@'
+     3. Other packages/directories
+     4. This package directory
+     5. css, then svg 
+  2. defaults before named
+  3. alphabetic
+
+For example:
 ```
 import NpmLib from 'NpmLib'
 import {item} from 'OtherNpmLib'
