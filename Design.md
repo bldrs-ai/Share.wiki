@@ -3,7 +3,7 @@ Share is a [Single Page Application](https://en.wikipedia.org/wiki/Single-page_a
 # Frameworks
 Share uses the [React](https://reactjs.org/) component framework and [MUI Component Library](https://mui.com/).
 
-As the user interacts with the application, major state changes are reflected as URL-based events with [React Router](https://reactrouter.com/).
+As the user interacts with the application, major state changes are reflected as URL-based events with [React Router](https://reactrouter.com/).  Larger state is kept in a global [Zustand](https://zustand-demo.pmnd.rs/) store.
 
 The 3D viewer for IFC is [IFC.js](https://ifcjs.github.io/info/).
 
@@ -15,7 +15,7 @@ We store settings in [HTTP cookies](https://en.wikipedia.org/wiki/HTTP_cookie), 
 We test with [Jest](https://jestjs.io/), lint with [eslint](https://eslint.org/), build with [esbuild](https://esbuild.github.io/).
 
 # Hosting
-The code and issue tracking are at https://github.com/bldrs-ai/Share.  The website is as a static page using [GitHub Pages](https://pages.github.com/) and reachable at http://bldrs.ai.
+The code and issue tracking are at https://github.com/bldrs-ai/Share.  The website is mostly a static page, served on Netlify, which has server-side support for react-router.  The production site is at http://bldrs.ai.
 
 # Detailed Design
 ## URL Structure
