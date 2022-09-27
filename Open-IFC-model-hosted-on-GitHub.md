@@ -9,7 +9,7 @@ https://raw.githubusercontent.com/{Organization}/{Repository}/{branch}/{filename
 
 Instructions: <br />
 
-1. Navigate to GitHub repository, for example [here](https://github.com/Swiss-Property-AG/Portfolio)
+1. Navigate to GitHub repository, for example [here](https://github.com/Swiss-Property-AG/Turmfalke-Public)
 <img width="1299" alt="image" src="https://user-images.githubusercontent.com/3433606/163226550-b9bb4282-a6f6-44c4-9c28-5dddfdac602c.png">
 
 
