@@ -131,6 +131,13 @@ https://host/share/v/p/index.ifc?q=wall
 https://host/share/v/p/index.ifc/84/103?q=wall
 ```
 
+## GUID search
+Raw GUIDs may be searched directly as query strings
+```
+# The front box in the Bldrs logo:
+https://host/share/v/p/index.ifc?q=2IenVgx2bDVfGVjVGJn15E
+```
+
 # Embedded Application Tokens
 Share is being developed to host [embedded applications](https://github.com/bldrs-ai/Share/wiki/Design:-Apps) via library and iframe.
 
