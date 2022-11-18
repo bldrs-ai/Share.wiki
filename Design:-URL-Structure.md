@@ -155,3 +155,14 @@ Each application needs a unique prefix with Bldrs.  Current prefixes are:
 “i”: issues
 “p”: cut-plane
 ```
+
+### Param Syntax
+```
+::  param separator
+:   label-value separator
+,   list of values separator
+=   named value assignment
+
+e.g.
+https://host/share/v/p/index.ifc#c:1,2,3::p:x=1,z=2
+```
