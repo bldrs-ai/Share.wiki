@@ -10,10 +10,10 @@ Some docs from early in the cycle will be on our GDocs instance and published as
 
 We're using GitHub [issues](https://github.com/bldrs-ai/Share/issues) and [projects](https://github.com/orgs/bldrs-ai/projects?query=is%3Aopen&type=new) to track work and communicate priorities.  We're still figuring out how to use Projects effectively.  In the meantime, the issues are the source of truth and Projects are used mainly for organization and views of issues.
 
-A good issue will be:
- - Focused: one logical/holistic change.  Less is more.
- - Clear: Write a good description that describes the context, goal and next steps.
- - Demonstrated: Screens or examples for comparison help a lot.
+_**A good issue will be:**_
+ _**- Focused: one logical/holistic change.  Less is more.**_
+ _**- Clear: Write a good description that describes the context, goal and next steps.**_
+ _**- Demonstrated: Screens or examples for comparison help a lot.**_
 
 ## Issue Lifecycle
  1) Creator is responsible for status, unless there's an assignee.  Creator closes issue, just like PR.
@@ -91,12 +91,12 @@ https://&lt;your site&gt;/share/v/p/index.ifc
 
 # Pull Requests
 
-A good pull request will be:
- - Focused: one logical/holistic change.  Less is more.
- - Clear: Well-factored, commented, no debugging, etc.
- - [Good commit messages](https://cbea.ms/git-commit/). "a commit message shows whether a developer is a good collaborator"
- - Tested: focused and clear unit tests that exercise the key changes in your PR.
- - Demonstrated: a link to a live demo of your PR.
+_**A good pull request will be:**_
+ _**- Focused: one logical/holistic change.  Less is more.**_
+ _**- Clear: Well-factored, commented, no debugging, etc.**_
+ _**- [Good commit messages](https://cbea.ms/git-commit/). "a commit message shows whether a developer is a good collaborator"**_
+ _**- Tested: focused and clear unit tests that exercise the key changes in your PR.**_
+ _**- Demonstrated: a link to a live demo of your PR.**_
 
 ## Draft PRs
 If the PR is a work-in-progress, open it as a Draft.  Drafts may have debugging code enabled, tests disabled, etc..
