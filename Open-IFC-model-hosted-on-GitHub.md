@@ -13,7 +13,7 @@ Instructions: <br />
 <img width="1299" alt="image" src="https://user-images.githubusercontent.com/3433606/163226550-b9bb4282-a6f6-44c4-9c28-5dddfdac602c.png">
 
 
-2. Select the model, e.g. [here](https://github.com/Swiss-Property-AG/Portfolio/blob/main/EISVOGEL.ifc)
+2. Select the model, e.g. [here](https://github.com/Swiss-Property-AG/Eisvogel-Public/blob/main/EISVOGEL.ifc)
 <img width="1290" alt="image" src="https://user-images.githubusercontent.com/3433606/163226585-5574c7f2-fc7f-48af-bd1d-cdd5901c65d4.png">
 
 
