@@ -128,3 +128,11 @@ Quick reference for how to merge from upstream into your fork:
 > git merge upstream/main --no-commit
 # then review the changes and proceed creating a commit and PR as usual
 ```
+
+# Error Tracking
+
+[Sentry](https://sentry.io) is an open-source tool that helps developers track errors in real-time as they occur in production environments.
+
+Share uses the Sentry SDK for its error tracking. As exceptions are raised within the application, the SDK will send the events to Sentry's platform where they can be reviewed.
+
+Access to Sentry is limited to BLDRS employees and contractors. If you don't have access, reach out to @pablo for an invite.
