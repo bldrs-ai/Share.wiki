@@ -138,31 +138,5 @@ Raw GUIDs may be searched directly as query strings
 https://host/share/v/p/index.ifc?q=2IenVgx2bDVfGVjVGJn15E
 ```
 
-# Embedded Application Tokens
-Share is being developed to host [embedded applications](https://github.com/bldrs-ai/Share/wiki/Design:-Apps) via library and iframe.
-
-## Application State Tokens
-Embedded applications should use a State Token to refer to their state.  State Tokens are required for *Cross-session persistence*.
-
-Small amounts of state should be directly encoded as parameters, e.g. with camera, which includes the coordinates.  This state is implicitly persistent across sessions.
-
-Larger amounts of state should be stored in browser datastructures or services, such as IndexedDB, or in Application backends.  The State Token can be used as the primary key for CRUD operations against backend stores, but that is the responsibility of the Application author.
-
-## Registered State Token Prefixes
-Each application needs a unique prefix with Bldrs.  Current prefixes are:
-```
-“c”: camera
-“i”: issues
-“p”: cut-plane
-```
-
-### Param Syntax
-```
-::  param separator
-:   label-value separator
-,   list of values separator
-=   named value assignment
-
-e.g.
-https://host/share/v/p/index.ifc#c:1,2,3::p:x=1,z=2
-```
+## State Tokens
+See [URL Structure: State Tokens](https://github.com/bldrs-ai/Share/wiki/Design:-URL-Structure:-State-Tokens)
