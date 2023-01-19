@@ -138,5 +138,5 @@ Raw GUIDs may be searched directly as query strings
 https://host/share/v/p/index.ifc?q=2IenVgx2bDVfGVjVGJn15E
 ```
 
-## State Tokens
+# State Tokens
 See [URL Structure: State Tokens](https://github.com/bldrs-ai/Share/wiki/Design:-URL-Structure:-State-Tokens)
