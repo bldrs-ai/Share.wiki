@@ -11,7 +11,20 @@ Share maintains navigation state in the URL.
 =   named value assignment
 
 e.g.
-https://host/share/v/p/index.ifc#c:1,2,3::p:x=1,z=2
+https://host/share/v/p/index.ifc#c:1,2,3::p:x=1.234,z=2.345
+```
+
+## Camera Tokens
+The camera token encodes the camera position and the target look at position:
+```
+https://bldrs.ai/share/v/p/index.ifc#c:-111.37,14.94,90.63,-43.48,15.73,-4.34
+```
+
+## CutPlane Tokens
+The cut plane token encodes which cut planes are active and their offset:
+```
+https://bldrs.ai/share/v/p/index.ifc#p:x,z
+https://bldrs.ai/share/v/p/index.ifc#p:x=1.234,z=2.345
 ```
 
 ## Feature State Tokens
