@@ -55,8 +55,9 @@ At the time of posting, this was in sync with:
 # Setup & Package Scripts
 ```
 > yarn install
-> yarn serve
+> NODE_ENV=development yarn serve
 # Now open your browser to http://localhost:8080/
+# alternatively, just 'yarn serve' to see e.g. production comments
 ```
 
 ## Package Scripts
