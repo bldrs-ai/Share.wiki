@@ -70,6 +70,10 @@ At the time of posting, this was in sync with:
 - ```yarn test``` runs unit tests (jest test runner)
 - ```yarn lint``` runs lint (eslint)
 - ```yarn precommit``` alias for yarn test && yarn lint, but must run without error for commits to succeed.
+- ```yarn cypress``` run integration tests
+- ```yarn cypress-spec``` run a single test (e.g. yarn cypress-spec cypress/e2e/home/homepage.cy.js)
+- ```yarn cypress-headed``` run integration tests with browser in headed mode so you can watch and inspect
+- ```yarn cypress-headed-spec``` run a single test in browser headed mode (e.g. yarn cypress-headed-spec cypress/e2e/home/homepage.cy.js)
 
 ## Build & Include IFC files to publish
 Build the static serving directory, including any of your IFC files
