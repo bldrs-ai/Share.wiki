@@ -37,9 +37,9 @@ https://bldrs.ai/share/v/p/index.ifc#i:1234
 In the current implementation, this issue is also backed by a GitHub issue with the same ID.
 
 ### Placemark Token
-The placemark token encodes the location of a place in the scene, marked by an in-scene icon:
+The placemark token encodes the `x,y,z` location of a place in the scene, marked by an in-scene icon:
 ```
-https://bldrs.ai/share/v/p/index.ifc#m:x,z,z
+https://bldrs.ai/share/v/p/index.ifc#m:1.1,2.2,3.3
 ```
 There maybe be many placemarks in the scene, but only 1 currently active (TODO(pablo): maybe multiple?). The currently active placemark will have a visually emphasized icon.  The default icon for the rest will be visually present, but deemphasized.
 
