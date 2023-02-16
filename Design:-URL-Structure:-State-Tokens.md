@@ -43,6 +43,13 @@ https://bldrs.ai/share/v/p/index.ifc#m:1.1,2.2,3.3
 ```
 There maybe be many placemarks in the scene, but only 1 currently active (TODO(pablo): maybe multiple?). The currently active placemark will have a visually emphasized icon.  The default icon for the rest will be visually present, but deemphasized.
 
+### Cut-Plane Token
+The cut-plane token encodes the currently active cut planes, which reveal cross-sections of the model, e.g.:
+```
+https://bldrs.ai/share/v/p/index.ifc#p:y=-5.28,z=5.515
+```
+Each cut-plane may be active independent of the others, so a coordinate order is insufficient and the name of the plane must be present to disambiguate.
+
 ## Application State Tokens
 [Embedded applications](https://github.com/bldrs-ai/Share/wiki/Design:-Apps) should use a State Token to refer to their state.  State Tokens are required for *Cross-session persistence*.
 
