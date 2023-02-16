@@ -46,7 +46,7 @@ There maybe be many placemarks in the scene, but only 1 currently active. The cu
 #### Possible extensions:
 TODO(pablo)...
 - Maybe multiple active tokens in a single URL?
-- Maybe optional text label, e.g. m:1,2,3,Hello%20World
+- Maybe optional text label, e.g. `m:1,2,3,Hello%20World`
 
 ### Cut-Plane Token
 The cut-plane token encodes the currently active cut planes, which reveal cross-sections of the model, e.g.:
