@@ -14,26 +14,34 @@ e.g.
 https://host/share/v/p/index.ifc#c:1,2,3::p:x=1.234,z=2.345
 ```
 
-## Camera Tokens
-The camera token encodes the camera position and the target look at position:
+## Feature State Tokens
+Each feature that controls navigation stores its state with a unique prefix.  Current prefixes are:
+```
+"c": camera
+"i": issues
+"m": placemark
+"p": cut-plane
+```
+
+### Camera Token
+The camera token encodes the camera position and the target look at position, e.g.:
 ```
 https://bldrs.ai/share/v/p/index.ifc#c:-111.37,14.94,90.63,-43.48,15.73,-4.34
 ```
 
-## CutPlane Tokens
-The cut plane token encodes which cut planes are active and their offset:
+### Issue Token
+The issue token encodes the currently active Note, which should be displayed next to the scene, e.g.:
 ```
-https://bldrs.ai/share/v/p/index.ifc#p:x,z
-https://bldrs.ai/share/v/p/index.ifc#p:x=1.234,z=2.345
+https://bldrs.ai/share/v/p/index.ifc#i:1234
 ```
+In the current implementation, this issue is also backed by a GitHub issue with the same ID.
 
-## Feature State Tokens
-Each feature that controls navigation stores its state with a unique prefix.  Current prefixes are:
+### Placemark Token
+The placemark token encodes the location of a place in the scene, marked by an in-scene icon:
 ```
-“c”: camera
-“i”: issues
-“p”: cut-plane
+https://bldrs.ai/share/v/p/index.ifc#m:x,z,z
 ```
+There maybe be many placemarks in the scene, but only 1 currently active (TODO(pablo): maybe multiple?). The currently active placemark will have a visually emphasized icon.  The default icon for the rest will be visually present, but deemphasized.
 
 ## Application State Tokens
 [Embedded applications](https://github.com/bldrs-ai/Share/wiki/Design:-Apps) should use a State Token to refer to their state.  State Tokens are required for *Cross-session persistence*.
