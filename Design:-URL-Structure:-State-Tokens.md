@@ -41,7 +41,12 @@ The placemark token encodes the `x,y,z` location of a place in the scene, marked
 ```
 https://bldrs.ai/share/v/p/index.ifc#m:1.1,2.2,3.3
 ```
-There maybe be many placemarks in the scene, but only 1 currently active (TODO(pablo): maybe multiple?). The currently active placemark will have a visually emphasized icon.  The default icon for the rest will be visually present, but deemphasized.
+There maybe be many placemarks in the scene, but only 1 currently active. The currently active placemark will have a visually emphasized icon.  The default icon for the rest will be visually present, but deemphasized.
+
+#### Possible extensions:
+TODO(pablo)...
+- Maybe multiple active tokens in a single URL?
+- Maybe optional text label, e.g. m:1,2,3,Hello%20World
 
 ### Cut-Plane Token
 The cut-plane token encodes the currently active cut planes, which reveal cross-sections of the model, e.g.:
