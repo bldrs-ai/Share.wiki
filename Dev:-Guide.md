@@ -107,7 +107,8 @@ _**A good pull request will be:**_
  1) PR Creator is responsible for status throughout the PR lifecycle, unless there's an assignee who has accepted it.
    - We typically don't use assignees for PRs, unlike issues.  The assignee is basically the creator.
  2) Always set **labels** and **Project** (Project should be bldrs.ai - March 2023).
- 3) Request a review from one or two of the editors of the files you're editing. Prefer recent editors.  Include at least one Admin.
+ 3) Request a review from one or two of the editors of the files you're editing. Prefer recent editors.  Include at least one Project Lead or 
+Admin, see [Teams](https://github.com/orgs/bldrs-ai/teams).
  4) The Reviewer should quickly evaluate the overall status and functionality of the PR and request any major changes.
  5) If the PR isn't ready yet (it doesn't meet the criteria above), please ask the Creator to switch it to a Draft PR
    - Draft PRs can stay in the review queue for up to 3 weeks, then we'll ask the Creator to close it and come back with a new approach later.
