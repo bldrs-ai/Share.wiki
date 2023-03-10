@@ -60,6 +60,13 @@ At the time of posting, this was in sync with:
 # alternatively, just 'yarn serve' to see e.g. production comments
 ```
 
+## Local Dev Server environment variables
+|Name|Expected Value|Description|
+|----|--------------|-----------|
+|`AUTH0_DOMAIN`|`bldrs.us.auth0.com`|Auth0 security domain|
+|`OAUTH2_REDIRECT_URI`|`http://localhost:8080/share`|URL where you are running your application|
+|`GITHUB_BASE_URL`|`https://git.bldrs.dev/p/gh`|URL to Share OAuth Proxy that permits your local application URL|
+
 ## Package Scripts
 - ```yarn build``` alias for yarn build of share, storybook
 - ```yarn build-share``` rebuilds the docs folder and builds share into it
