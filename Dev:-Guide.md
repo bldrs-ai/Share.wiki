@@ -111,6 +111,8 @@ _**A good pull request will be:**_
  - _**Demonstrated: a link to a live demo of your PR.**_
 
 ## PR Lifecycle
+![image](https://user-images.githubusercontent.com/2480879/227029782-10021474-6ea0-4222-ab41-7368d4053def.png)
+
  1) PR Creator is responsible for status throughout the PR lifecycle, unless there's an assignee who has accepted it.
    - We typically don't use assignees for PRs, unlike issues.  The assignee is basically the creator.
  2) Always set **labels** and **Project** (Project should be bldrs.ai - March 2023).
