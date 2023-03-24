@@ -45,4 +45,31 @@ export default (
 )
 ```
 
-TODO(pablo): Show more complex example with theme, etc..
+### Theme support, Helmet, etc.
+from `src/Components/About/AboutDialog.fixture.jsx`:
+
+This example uses a hook, so the top-level export is a function component.  The name here, `Example`, doesn't seem to matter.
+
+```
+import React from 'react'
+import {HelmetProvider} from 'react-helmet-async'
+import {ThemeProvider} from '@mui/material/styles'
+import useShareTheme from '../../theme/Theme'
+import {AboutDialog} from './AboutControl'
+
+
+/** @return {React.Component} */
+export default function Example() {
+  return (
+    <HelmetProvider>
+      <ThemeProvider theme={useShareTheme()}>
+        <AboutDialog
+          isDialogDisplayed={true}
+          // eslint-disable-next-line no-empty-function
+          setIsDialogDisplayed={() => {}}
+        />
+      </ThemeProvider>
+    </HelmetProvider>
+  )
+}
+```
