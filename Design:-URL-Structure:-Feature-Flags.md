@@ -20,7 +20,7 @@ This modifies the NavTree to include a selector that switches the tree from hier
 
 Status: Functionally complete.  Needs design review, [#720](https://github.com/bldrs-ai/Share/issues/720).
 
-Flag: `?feature=navTypes`
+Flag: `?feature=navtypes`
 
 ```
 https://bldrs.ai/share/v/gh/pablo-mayrgundter/freality/master/bldrs/example.ifc?feature=navtypes
