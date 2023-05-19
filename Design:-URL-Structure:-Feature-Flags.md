@@ -13,6 +13,11 @@ e.g.:
 https://bldrs.ai/share/v/gh/pablo-mayrgundter/freality/master/bldrs/example.ifc?feature=apps
 ```
 
+Then click the App Store button to open the drawer:
+
+<img width="228" alt="image" src="https://github.com/bldrs-ai/Share/assets/2480879/fba0483d-95db-4cfd-ada9-8c330a246958">
+
+
 
 ## Placemarks
 
