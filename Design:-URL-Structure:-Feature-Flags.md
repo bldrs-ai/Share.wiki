@@ -1,6 +1,19 @@
 Bldrs is using a `?feature=<feature name>` query param to enable experimental features and allow for progressive launch of complex features.
 
 # Current Feature Flags
+## Apps
+This enables [Apps](https://github.com/bldrs-ai/Share/wiki/Design%3A-Apps), a Side Drawer for an embedded iframe containing an app that interacts with the Share app.
+
+Status: Work in progress.  See [these PRs](https://github.com/bldrs-ai/Share/pulls?q=is%3Apr+is%3Aclosed+matrix).
+
+Flag: `?feature=apps`
+
+e.g.:
+```
+https://bldrs.ai/share/v/gh/pablo-mayrgundter/freality/master/bldrs/example.ifc?feature=apps
+```
+
+
 ## Placemarks
 
 This enables placemarks to be created in Notes and added to the scene, a la Google Maps.
