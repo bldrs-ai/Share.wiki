@@ -4,11 +4,39 @@ Bldrs is developing Share mostly in the open.  We're following a lifecycle like 
 
 User feedback -> summarized requirements -> product reqs -> product screens -> GitHub issues -> code and deployment
 
-Some docs from early in the cycle will be on our GDocs instance and published as they move from drafts to finalized specs.  Check out the #design channel on our Discord for these.
+## Workflow Tools: Discord, GDocs, Figma&Shortcut, Github
+
+  - Discussions in [Discord](https://discord.gg/apWHfDtkJs)
+  - General docs incl Requirements in Google Docs
+  - UX is in Figma & Shortcut
+  - High-level dev projects in Github [projects](https://github.com/orgs/bldrs-ai/projects?query=is%3Aopen&type=new)
+  - Dev tasks & bugs in Github [issues](https://github.com/bldrs-ai/Share/issues)
+
+We maintain a leveled mapping from UX ↔ GitHub like this:
+- Shortcut Epics/Stories & Figma ↔ High-level Requirements in Google Docs 
+- Shortcut Epic ↔ GitHub Project (Title = $EpicName - $Stage)
+  - Shortcut Story ↔ GitHub Milestone (Title = $EpicName: $StoryName)
+    - Shortcut UX Task ↔ GitHub UX Tracking Issue (Title = "UX: $TaskTitle", Body = List of Dev Task Issue Numbers)***
+      - Dev Tasks ↔ GitHub Dev Issue
+        - Pull Request(s)
+
+### Example: Open (100)
+
+One of our Epics is the Minimum Viable Feature for opening files.  "100" is our shorthand for MVF, similar to a sketch or schematic capture in Architectural design.  We'll revisit Open again at 200, 300 and 400 detail levels later.
+
+- Shortcut Epic: Open (100) ↔ GitHub Project: [Open (100)](https://github.com/orgs/bldrs-ai/projects/45)
+  - Shortcut Story: First time user - Open sample project ↔ GitHub Milestone: [First time user - Open sample project](https://github.com/bldrs-ai/Share/milestone/6)
+    - Shortcut UX Task #1 ↔ GitHub Issue: [UX: Click Open Project #757](https://github.com/bldrs-ai/Share/issues/757)
+      - Dev Tasks #1 ↔ GitHub Issue: [Add and wire up 'Open Project' button to About component](https://github.com/bldrs-ai/Share/issues/755)
+        - Pull Request(s)...
+      - Dev Tasks #2 ↔ GitHub Issue...
+        - Pull Request(s)...
+      - Dev Tasks #3 ↔ GitHub Issue...
+        - Pull Request(s)...
 
 # Issues & Projects
 
-We're using GitHub [issues](https://github.com/bldrs-ai/Share/issues) and [projects](https://github.com/orgs/bldrs-ai/projects?query=is%3Aopen&type=new) to track work and communicate priorities.  We're still figuring out how to use Projects effectively.  In the meantime, the issues are the source of truth and Projects are used mainly for organization and views of issues.
+We're still figuring out how to use Projects effectively.  In the meantime, the issues are the source of truth and Projects are used mainly for organization and views of issues.
 
 _**A good issue will be:**_
  - _**Focused: one logical/holistic change.  Less is more.**_
