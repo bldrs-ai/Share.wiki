@@ -84,13 +84,13 @@ http://host/share/v/gh/<org>/<repo>/<branch>/<filename>
 E.g.:
 
 ```
-http://host/share/v/gh/buildrs/Share/main/public/index.ifc
+http://host/share/v/gh/bldrs-ai/Share/main/public/index.ifc
 ```
 
-The segment “buildrs/Share/main/public/index.ifc” triggers an HTTP fetch to:
+The segment “bldrs-ai/Share/main/public/index.ifc” triggers an HTTP fetch to:
 
 ```
-http://raw.githubusercontent.com/buildrs/Share/main/public/index.ifc
+http://raw.githubusercontent.com/bldrs-ai/Share/main/public/index.ifc
 ```
 
 ## Element Reference
