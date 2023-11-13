@@ -97,7 +97,7 @@ A full listing of environment variables is in [tools/esbuild/common.js#buildConf
 |`GITHUB_BASE_URL`|`https://git.bldrs.dev/p/gh`|URL to Share OAuth Proxy that permits your local application URL|
 |`RAW_GIT_PROXY_URL`|`https://rawgit.bldrs.dev/r` OR 'https://raw.githubusercontent.com'||
 
-See [RGHUC_and_Ratelimits]
+See [Raw-GitHub-User-Content-and-Ratelimits](https://github.com/bldrs-ai/Share/wiki/Raw-GitHub-User-Content-and-Ratelimits)
 
 ## Package Scripts
 - ```yarn build``` alias for yarn build of share, storybook
