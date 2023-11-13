@@ -89,6 +89,7 @@ At the time of posting, this was in sync with:
 ```
 
 ## Local Dev Server environment variables
+A full listing of environment variables is in [tools/esbuild/common.js#buildConfig](https://github.com/bldrs-ai/Share/blob/main/tools/esbuild/common.js)
 |Name|Expected Value|Description|
 |----|--------------|-----------|
 |`AUTH0_DOMAIN`|`bldrs.us.auth0.com`|Auth0 security domain|
