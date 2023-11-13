@@ -21,6 +21,19 @@ they are automatically navigated to the project logo:
 
 If the path refers to an IFC file the IFC.js loader is used to load the file path and display it.
 
+## Versions in Path
+
+This file:
+
+`https://github.com/OlegMoshkovich/Bldrs_Plaza/commits/main/IFC_STUDY.ifc`
+
+Has multiple versions, that can be referenced directly by git sha hash path:
+```
+v1 https://github.com/OlegMoshkovich/Bldrs_Plaza/blob/5f424a0869345649d78f819d365ea642c4789458/IFC_STUDY.ifc
+v2 https://github.com/OlegMoshkovich/Bldrs_Plaza/blob/4566a63cc29a0c7673db8ba992d597b16a671b87/IFC_STUDY.ifc
+...
+```
+
 # App
 App is **share**:
 
