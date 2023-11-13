@@ -96,7 +96,7 @@ A full listing of environment variables is in [tools/esbuild/common.js#buildConf
 |`OAUTH2_REDIRECT_URI`|`http://localhost:8080/share`|URL where you are running your application|
 |`GITHUB_BASE_URL`|`https://git.bldrs.dev/p/gh`|URL to Share OAuth Proxy that permits your local application URL|
 |`RAW_GIT_PROXY_URL`|`https://rawgit.bldrs.dev/r` OR 'https://raw.githubusercontent.com'|See [Raw-GitHub-User-Content-and-Ratelimits](https://github.com/bldrs-ai/Share/wiki/Raw-GitHub-User-Content-and-Ratelimits)|
-|`SENTRY_ENVIRONMENT`|(production|staging|development)|Exception reporting|
+|`SENTRY_ENVIRONMENT`|(production OR staging OR development)|Exception reporting|
 
 
 ## Package Scripts
