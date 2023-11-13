@@ -1,6 +1,20 @@
-- RAW_GIT_PROXY_URL: https://rawgit.bldrs.dev/r is used in Prod & Deploy Previews, but 
+- Option 1: GH API, but this is 60 calls / hour / IP unauth'd [GH Rest API](https://docs.github.com/en/rest/overview/rate-limits-for-the-rest-api?apiVersion=2022-11-28).  So we take it from this that the intended SLO is ad hoc CLI requests.  Should not be relied on for regular production use.
+  - So maybe for super-casual anonymous public users, this might be fine.
+- Option 2: RGHUC can be accessed directly via browser fetch calls via HTTP (and might be the path given back by Octokit) and these are not explicitly rate limited (tho maybe there's CDN/DDoS stuff we haven't seen/in exceptional circumstances)
+  - Therefore we use a resolution strategy where we probe the RGHUC endpoint and in the case of LFS will get back a git LFS forwarding header, which we take as a signal to switch to MGHUC.
+  - This CANNOT be a `fetch` and MUST be an XHR because we need to send custom HTTP headers, mamely:
+    - Range header is used to fetch first 64 bytes of the object, which AT THIS POINT we still don't know if it's an LFS pointer or an actual sizeable regular Model file.  That's why the Range request.
+    - We think this makes us very good users wrt GitHub resources and expectations on public services.
+    - That triggers XHR
+    - That triggers CORS
+    - CORS is explicitly denied on RGHUC, which we expect e.g.:
+      - html5 web player, would have many small range requests (which we use as a header check) to download the movie as it gets played.
 
-RGHUC can be accessed directly from the browser via HTTP (and might be the path given back by Octokit) EXCEPT in the case of LFS, which needs an additional resolution step.  For example:
+For anyone at GH Reading this, please add a marker to the HTTP response on GHUC that lets us easily detect LFS without needing to download and evaluate the content itself/range-request.
+
+For example:
+
+- RAW_GIT_PROXY_URL: https://rawgit.bldrs.dev/r is used in Prod & Deploy Previews, but 
 
 Normal (small) file on RGHUC:
 ```
