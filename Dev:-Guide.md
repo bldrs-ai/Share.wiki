@@ -18,7 +18,7 @@ We maintain a leveled mapping from UX ↔ GitHub like this:
   - Shortcut Story ↔ GitHub Milestone (Title = $EpicName: $StoryName)
     - Shortcut UX Task ↔ GitHub UX Tracking Issue (Title = "UX: $TaskTitle", Body = List of Dev Task Issue Numbers)***
       - Dev Tasks ↔ GitHub Dev Issue
-        - Pull Request(s)
+        - Pull Request(s), and cross-linked, Issues ↔ PRs
 
 ### Example: Open (100)
 
