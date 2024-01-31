@@ -2,15 +2,36 @@
 
 Bldrs is developing Share mostly in the open.  We're following a lifecycle like this:
 
-User feedback -> summarized requirements -> product reqs -> product screens -> GitHub issues -> code and deployment
+User feedback -> summarized requirements -> Requirements -> UX (epics, stories, tasks) -> UX-to-GitHub issue mapping -> code and deployment
 
 ## Workflow Tools: Discord, GDocs, Figma&Shortcut, Github
-
   - Discussions in [Discord](https://discord.gg/apWHfDtkJs)
   - General docs incl Requirements in Google Docs
   - UX is in Figma & Shortcut
   - High-level dev projects in Github [projects](https://github.com/orgs/bldrs-ai/projects?query=is%3Aopen&type=new)
   - Dev tasks & bugs in Github [issues](https://github.com/bldrs-ai/Share/issues)
+
+## Planning
+Our main Planning project is [here](https://github.com/orgs/bldrs-ai/projects/50/views/1)
+
+We define our company's long-term, annual and quarterly goals using the [OKR](https://en.wikipedia.org/wiki/Objectives_and_key_results) system.
+
+We further break down long-term goals into product goals defined in terms of product Epics, Stories & Tasks and then develop at the Story & Task level during 2-week Sprints.
+
+## UX: Epics, Stories, Tasks
+
+### Epic
+An Epic is a clearly defined value proposition to a user, e.g. "Bldrs Share can now open IFC" and comprises a major development effort to support that UX.
+
+### Story
+Epics are broken into UX stories, that tell how a user accomplishes a significant step related to the Epic, e.g. "In Share, I got to the Open dialog, choose an IFC file, and click Open.  Then it displays."
+
+### Task
+Tasks are the fine-grained steps within Stories that represent atomic UI actions and responses, e.g. clicking on a button, after which a dialog is displayed.
+
+## Sprints
+
+We turn UX Stories into GitHub Milestones and further map our planning to GH like this:
 
 We maintain a leveled mapping from UX ↔ GitHub like this:
 - Shortcut Epics/Stories & Figma ↔ High-level Requirements in Google Docs 
@@ -34,9 +55,7 @@ One of our Epics is the Minimum Viable Feature for opening files.  "100" is our 
       - Dev Tasks #3 ↔ GitHub Issue...
         - Pull Request(s)...
 
-# Issues & Projects
-
-We're still figuring out how to use Projects effectively.  In the meantime, the issues are the source of truth and Projects are used mainly for organization and views of issues.
+# Issues
 
 _**A good issue will be:**_
  - _**Focused: one logical/holistic change.  Less is more.**_
