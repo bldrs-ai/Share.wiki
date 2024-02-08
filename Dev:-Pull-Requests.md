@@ -13,7 +13,7 @@ Install our precommit checks for test & lint.
 yarn husky-init
 ```
 
-Subsequently, commits in your local repo will trigger `yarn precommit` which aliases to `yarn lint && yarn test`.
+Subsequent commits in your local repo will trigger `yarn precommit` which aliases to `yarn lint && yarn test`.
 
 To bypass these for local dev, add the `-n` flag to git commit, e.g. `git commit -nm 'Message'`
 
