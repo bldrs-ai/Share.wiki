@@ -109,7 +109,7 @@ https://host/share/v/p/index.ifc?q=2IenVgx2bDVfGVjVGJn15E
 # State Tokens
 Share maintains navigation state in the URL.
 
-## Param Syntax
+## Syntax
 ```
 ::  param separator
 :   label-value separator
