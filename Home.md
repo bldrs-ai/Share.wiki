@@ -4,7 +4,7 @@ Welcome to the Share wiki!
 - [[Hosting:-GitHub]]
 - [[Hosting:-Local]]
 
-## Dev: Getting Started
+## Dev Guide
 - [[Dev: Planning]]
 - [[Dev: Contributing]], [[Dev: Pull Requests]], [[Dev: Issues]]
 - [[Dev: Server]]
