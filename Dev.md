@@ -1,6 +1,5 @@
-- [[Dev: Planning]], [[Dev: Issues]]
-- [[Dev: Contributing]], [[Dev: Style]], [[Dev: Testing]]
-- [[Dev: Pull Requests]]
+- [[Dev: Planning]], [[Dev: Contributing]], [[Dev: Issues]]
+- [[Dev: Style]], [[Dev: Testing]], [[Dev: Pull Requests]]
 - [[Dev: Server]]
 
 ## Getting Started
