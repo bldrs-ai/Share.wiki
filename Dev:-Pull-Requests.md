@@ -15,7 +15,10 @@ yarn husky-init
 
 Subsequent commits in your local repo will trigger `yarn precommit` which aliases to `yarn lint && yarn test`.
 
-To bypass these for local dev, add the `-n` flag to git commit, e.g. `git commit -nm 'Message'`
+To bypass these for local dev, add the `-n` flag to git commit
+```
+git commit -nm 'Checkpoint with broken tests'
+```
 
 ## Lifecycle
  1) PR Creator drives the process
