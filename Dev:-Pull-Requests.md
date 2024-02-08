@@ -1,4 +1,4 @@
-_**A good pull request will be:**_
+_**A good pull request is:**_
  - _**Focused: one logical/holistic change.  Less is more.**_
  - _**Clear: Well-factored, commented, no debugging, etc.**_
  - _**[Good commit messages](https://cbea.ms/git-commit/). "a commit message shows whether a developer is a good collaborator"**_
