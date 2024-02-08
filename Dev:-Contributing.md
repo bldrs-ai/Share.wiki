@@ -1,6 +1,6 @@
 Hi!  Thanks for wanting to contribute!
 
-Please drop by to discuss your plans in our Discord, or find an issue from our queue and ping it.
+Please drop by to discuss your plans in our [Discord](https://discord.gg/9SxguBkFfQ), or find an issue from our queue and ping it.
 
 ## Fork & Branch Strategy
 To contribute, we suggest a variant of [fork and and branch](https://blog.scottlowe.org/2015/01/27/using-fork-branch-git-workflow/).
