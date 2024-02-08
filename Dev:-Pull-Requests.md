@@ -17,7 +17,7 @@ Subsequent commits in your local repo will trigger `yarn precommit` which aliase
 
 To bypass these for local dev, add the `-n` flag to git commit
 ```
-git commit -nm 'Checkpoint with broken tests'
+git commit -nm 'Checkpoint before tests working'
 ```
 
 ## Lifecycle
