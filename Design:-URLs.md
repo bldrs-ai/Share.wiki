@@ -57,7 +57,7 @@ The segment “bldrs-ai/Share/main/public/index.ifc” triggers an HTTP fetch to
 http://raw.githubusercontent.com/bldrs-ai/Share/main/public/index.ifc
 ```
 
-### Element Reference
+## Element Reference
 Elements in IFC models are have unique IDs for each element in the building.  Adding an ID to the model gives an *Element Reference*.
 
 ```
@@ -76,15 +76,6 @@ Note, the path is purely navigational, showing containment structure of each ele
 ```
 https://host/share/v/p/index.ifc/84/103/138/160
 https://host/share/v/p/index.ifc/160
-```
-
-#### Model Paths, UUID option
-IFC ids are unique but may change over time if the exporting tool re-encodes the file.
-
-So it may be more reliable to use UUIDs for the node, so instead of a path, the URL above might be:
-
-```
-https://host/share/v/p/index.ifc/00000-191239-AFEBC911-132E234A
 ```
 
 ## Search
@@ -170,7 +161,7 @@ https://bldrs.ai/share/v/p/index.ifc#p:y=-5.28,z=5.515
 ```
 Each cut-plane may be active independent of the others, so a coordinate order is insufficient and the name of the plane must be present to disambiguate.
 
-## Application State Tokens
+# Application State Tokens
 [Embedded applications](https://github.com/bldrs-ai/Share/wiki/Design:-Apps) should use a State Token to refer to their state.  State Tokens are required for *Cross-session persistence*.
 
 Small amounts of state should be directly encoded as parameters, e.g. with camera, which includes the coordinates.  This state is implicitly persistent across sessions.
