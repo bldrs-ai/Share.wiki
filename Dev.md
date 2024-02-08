@@ -1,10 +1,9 @@
-## Getting Started
 - [[Dev: Planning]], [[Dev: Issues]]
 - [[Dev: Contributing]], [[Dev: Style]], [[Dev: Testing]]
 - [[Dev: Pull Requests]]
 - [[Dev: Server]]
 
-## Setup
+## Getting Started
 Local serving on `http://localhost:8080/`
 ```
 yarn install
