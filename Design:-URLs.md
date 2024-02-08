@@ -23,60 +23,22 @@ they are automatically navigated to the project logo:
 
 If the path refers to an IFC file the IFC.js loader is used to load the file path and display it.
 
-## App
-App is **share**:
-
-```
-http://host/share/…
-```
-
-## Subject
-### Implicit (default)
-
-The default URL has no subject, as we will detect login credentials.  
-
-### Explicit
-If we grow to support multi-login like GDocs, we can do a backward-compatible insert of **subject** between app and view:
-
-```
-http://host/<app>/<subject>/<view>/...
-```
-
-To signal subject is present, use **/u** followed by a **login ordinal**:
-
-```
-http://host/share/u/0/<view>/...
-```
-
-Note, this could perhaps be a full email?  Like: /joe@example.com/
-
-## View
-View (or verb) for now just CadView with **/v**:
-
-```
-http://host/share/v/...
-```
-
 ## Model
-Model can either be a model in the current repository or a remote reference.
+Models can be either local or remote.
 
-### Project
-A reference to a file within the project is indicated with **/p** and then a local file path:
+[[Hosting: Local]]:
 
 ```
 http://host/share/v/p/index.ifc
 ```
+Here, index.ifc is in the root serving (build) folder of the application, i.e. /docs/index.ifc.
 
-Here, haus.ifc is in the root serving folder of the application on GitHub pages, i.e. /docs/haus.ifc.
-
-### Remote
-For remote, for now just other GitHub files signaled with a **/gh** prefix:
-
+[[Hosting: GitHub]]:
 ```
 http://host/share/v/gh/...
 ```
 
-#### GitHub Repository paths
+#### GitHub Paths
 GitHub repos are referenced by **organization** and **repository** name, followed by **branch and version** information and “public” for something.  To begin with we’ll just support public main branch.
 
 ```
