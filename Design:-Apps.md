@@ -1,6 +1,5 @@
 Share is being developed to host applications from third-party developers.
 
-# Overview
 Share has an App Drawer for hosting an App in an iframe that communicates with Share via Matrix.org's Widget API.  The communication is 2-way, and allows customization and driving behavior of the UI, or actions in the UI driving behavior in the App.
 
 ## Status
