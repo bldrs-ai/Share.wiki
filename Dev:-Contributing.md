@@ -1,5 +1,3 @@
-# Contributing Code
-
 Please find an issue from our issue queue and ask to work on it in our Discord under #share.  If you'd like to do new work that's not in issues, please create an issue and triage it also in #share with one of the project developers.
 
 ## Fork & Branch Strategy
