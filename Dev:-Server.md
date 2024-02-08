@@ -1,4 +1,11 @@
-# Local Dev Server environment variables
+Run the local server like so:
+
+```
+yarn install
+yarn serve
+```
+
+## Local Dev Server environment variables
 A full listing of environment variables is in [tools/esbuild/common.js#buildConfig](https://github.com/bldrs-ai/Share/blob/main/tools/esbuild/common.js)
 |Name|Expected Value|Description|
 |----|--------------|-----------|
