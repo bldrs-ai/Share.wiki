@@ -5,7 +5,7 @@ Share uses the [React](https://reactjs.org/) component framework and [MUI Compon
 
 As the user interacts with the application, major state changes are reflected as URL-based events with [React Router](https://reactrouter.com/).  Larger state is kept in a global [Zustand](https://zustand-demo.pmnd.rs/) store.
 
-The 3D viewer for IFC is [IFC.js](https://ifcjs.github.io/info/).
+The 3D viewer for IFC is [IFC.js](https://ifcjs.github.io/info/).  However, we use a custom fork of [web-ifc](https://github.com/IFCjs/web-ifc) to support larger models.  We intend to release this.  Please let us know if you're interested.
 
 Authentication is handled via integrated with [Auth0](http://auth0.com).
 
@@ -15,22 +15,18 @@ We store settings in [HTTP cookies](https://en.wikipedia.org/wiki/HTTP_cookie), 
 We test with [Jest](https://jestjs.io/), lint with [eslint](https://eslint.org/), build with [esbuild](https://esbuild.github.io/).
 
 # Hosting
-The code and issue tracking are at https://github.com/bldrs-ai/Share.  The website is mostly a static page, served on Netlify, which has server-side support for react-router.  The production site is at http://bldrs.ai.
+The website is mostly a static page, served on Netlify, which has server-side support for react-router.  The production site is at http://bldrs.ai.
 
 # Detailed Design
 ## URL Structure
 
-See the full [URL-Structure](https://github.com/bldrs-ai/Share/wiki/URL-Structure) specification.
+See the full [[Design: URLs]] specification.
 
 ## Privacy
 See [Share: Privacy Design](https://docs.google.com/document/d/1JnX7D9cIXdlBd1LfWi3PW9wBAPeNI4tIlI_FVkELCS4/edit#)
 
 ## Authentication
-Bldrs is evaluating [Auth0](https://auth0.com/) for third-party auth to GitHub and possibly other providers like Google, DropBox, etc..
-
-There is a draft PR #242 testing the integration.
-
-We are seeing the issues described in [auth0-spa-js FAQ](https://github.com/auth0/auth0-spa-js/blob/master/FAQ.md), namely that refreshing the page in Safari and Brave loses the authentication, but still works in Chrome.  This suggests we'll need to use one of the suggested workarounds there.
+Share uses [Auth0](https://auth0.com/) for third-party auth to GitHub and possibly other providers like Google, DropBox, etc..
 
 # Code Walks
 ## IFC Scene Load
