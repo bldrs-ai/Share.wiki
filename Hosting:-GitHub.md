@@ -1,20 +1,20 @@
 How to open models hosted on GitHub using URL.
 
-If you do not have a GitHub Account please read the [Introduction](https://github.com/bldrs-ai/Share/wiki/GitHub-model-hosting) 
+## Hosting Your Model on GitHub
+If you are new to git, create an account [here](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
 
-## Model URL format
-`https://github.com/{Organization}/{Repository}/blob/{branch}/{filename}`
+Once the account is created:
+1) Create a [new repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories)
+1) Then [upload your model](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
 
-`https://raw.githubusercontent.com/{Organization}/{Repository}/{branch}/{filename}`
-
-## Instructions
-1) Navigate to GitHub repository, for example [here](https://github.com/Swiss-Property-AG/Turmfalke-Public)
+## Viewing a GitHub Hosted Model
+1) Navigate to the GitHub repository, for example [here](https://github.com/Swiss-Property-AG/Turmfalke-Public)
 <img width="1299" alt="image" src="https://user-images.githubusercontent.com/3433606/163226550-b9bb4282-a6f6-44c4-9c28-5dddfdac602c.png">
 
 1) Select the model, e.g. [here](https://github.com/Swiss-Property-AG/Eisvogel-Public/blob/main/EISVOGEL.ifc)
 <img width="1290" alt="image" src="https://user-images.githubusercontent.com/3433606/163226585-5574c7f2-fc7f-48af-bd1d-cdd5901c65d4.png">
 
-1) Copy the link, e.g.: https://github.com/Swiss-Property-AG/Portfolio/blob/main/EISVOGEL.ifc
+1) Copy the page link, e.g.: https://github.com/Swiss-Property-AG/Portfolio/blob/main/EISVOGEL.ifc
 <img width="1292" alt="image" src="https://user-images.githubusercontent.com/3433606/163226612-8ccffcf5-47d3-4c28-a9f8-9d69cbceee4b.png">
 
 1) Paste the link into the BLDRS search bar
@@ -22,3 +22,8 @@ If you do not have a GitHub Account please read the [Introduction](https://githu
 
 1) BLDRS URL points to the GitHub model, for example [here](https://bldrs.ai/share/v/gh/Swiss-Property-AG/Portfolio/main/EISVOGEL.ifc)
 <img width="1193" alt="image" src="https://user-images.githubusercontent.com/2480879/165621827-a76f29a3-9ce7-4b16-9c99-584af1f6ecd9.png">
+
+## Model URL format
+`https://github.com/{Organization}/{Repository}/blob/{branch}/{filename}`
+
+`https://raw.githubusercontent.com/{Organization}/{Repository}/{branch}/{filename}`
