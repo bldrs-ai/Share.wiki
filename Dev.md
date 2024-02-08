@@ -3,12 +3,12 @@
 - [[Dev: Contributing]], [[Dev: Pull Requests]], [[Dev: Issues]]
 - [[Dev: Server]]
 
-## Setup & Package Scripts
+## Setup
 ```
 > yarn install
-> NODE_ENV=development yarn serve
+> yarn serve
 # Now open your browser to http://localhost:8080/
-# alternatively, just 'yarn serve' to see e.g. production comments
+# alternatively, 'NODE_ENV=production yarn serve' to see e.g. production comments
 ```
 
 ## Package Scripts
