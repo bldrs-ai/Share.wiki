@@ -5,6 +5,7 @@
 ## Getting Started
 Run the server like so for local serving on `http://localhost:8080/`
 ```
+yarn husky-init # installs precommit hook for test & lint
 yarn install
 yarn serve
 ```
