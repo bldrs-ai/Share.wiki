@@ -1,6 +1,6 @@
-Our main Planning project is [here](https://github.com/orgs/bldrs-ai/projects/50/views/1)
+Our planning process is: Feature Requests/Bugs -> Requirements -> UX (epics, stories, tasks) -> UX-to-GitHub issue mapping -> Dev -> Production
 
-We define our company's long-term, annual and quarterly goals using the [OKR](https://en.wikipedia.org/wiki/Objectives_and_key_results) system.
+Our main Planning project is [here](https://github.com/orgs/bldrs-ai/projects/50/views/1).  We define our company's long-term, annual and quarterly goals using the [OKR](https://en.wikipedia.org/wiki/Objectives_and_key_results) system.
 
 We further break down long-term goals into product goals defined in terms of product Epics, Stories & Tasks and then develop at the Story & Task level during 2-week Sprints.
 
