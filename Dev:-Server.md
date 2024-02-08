@@ -1,8 +1,12 @@
-Run the local server like so:
-
+Run the server like so for local serving on `http://localhost:8080/`
 ```
 yarn install
 yarn serve
+```
+
+To disable local dev mode, e.g. to make live GitHub API calls
+```
+NODE_ENV=production yarn serve
 ```
 
 ## Local Dev Server environment variables
