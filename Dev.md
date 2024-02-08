@@ -1,6 +1,7 @@
 ## Getting Started
-- [[Dev: Planning]]
-- [[Dev: Contributing]], [[Dev: Pull Requests]], [[Dev: Issues]]
+- [[Dev: Planning]], [[Dev: Issues]]
+- [[Dev: Contributing]], [[Dev: Style]], [[Dev: Testing]]
+- [[Dev: Pull Requests]]
 - [[Dev: Server]]
 
 ## Setup
