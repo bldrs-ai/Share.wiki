@@ -5,6 +5,7 @@ See the [Bldrs .eslintrc.js config](https://github.com/bldrs-ai/Share/blob/main/
 ## File layout
 - Default export should be first statement after import, 2 spaces between
 - Classes and most important functions should be sorted to top of file
+- Inside React component sort: useStore, useState, useHook, local var, useEffect, return <>
 
 ## Imports
 Import sort algorithm is:
