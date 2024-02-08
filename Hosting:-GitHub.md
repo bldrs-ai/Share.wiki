@@ -3,9 +3,7 @@ How to open models hosted on GitHub using URL.
 ## Hosting Your Model on GitHub
 
 ### Getting Started
-If you are new to git, create an account [here](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
-
-1) Create a [new repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories)
+If you are new to git, create an account [here](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).  Then [create a new repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories).
 
 ## Model Upload
 You can upload your models to GitHub in the Share app.
