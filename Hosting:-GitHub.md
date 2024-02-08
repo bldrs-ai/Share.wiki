@@ -1,11 +1,16 @@
 How to open models hosted on GitHub using URL.
 
 ## Hosting Your Model on GitHub
+
+### Getting Started
 If you are new to git, create an account [here](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
 
-Once the account is created:
 1) Create a [new repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories)
-1) Then [upload your model](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
+
+## Model Upload
+Since January 2024, you can upload your models to GitHub on bldrs.ai.  Use the Open dialog (file icon) or just Drag-and-Drop your file onto the app and you'll be prompted with a Save dialog, where you can choose your Organization/Repository/Filename on GitHub.
+
+If you're familiar with GitHub, you might also [upload your model directly](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository).
 
 ## Viewing a GitHub Hosted Model
 1) Navigate to the GitHub repository, for example [here](https://github.com/Swiss-Property-AG/Turmfalke-Public)
