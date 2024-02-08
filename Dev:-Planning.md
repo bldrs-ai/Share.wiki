@@ -1,4 +1,3 @@
-## Planning
 Our main Planning project is [here](https://github.com/orgs/bldrs-ai/projects/50/views/1)
 
 We define our company's long-term, annual and quarterly goals using the [OKR](https://en.wikipedia.org/wiki/Objectives_and_key_results) system.
