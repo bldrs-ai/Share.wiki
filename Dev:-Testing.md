@@ -19,11 +19,11 @@ Key Mock files using Jest (our testing framework):
 
 ## End-to-End/Integration Tests
 
-Goal: test the system as a whole.
+Goal: Ensure our functional requirements are validated as running in prod.
 
 Techniques:
-1) Each UX story should have a cypress test, so our functional requirements are validated as running in prod.
-1) Run cypress in local headed mode to see it step through UI actions.. Very useful for complex debugging.
+1) Each UX story should have a cypress test.  Each UX task should have one or more test cases. 
+1) Run cypress in local headed mode to see it step through UI actions.  Very useful for complex debugging.
 
 # Devices
 
