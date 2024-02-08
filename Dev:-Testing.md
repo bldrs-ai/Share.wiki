@@ -22,7 +22,7 @@ Key Mock files using Jest (our testing framework):
 Goal: Ensure our functional requirements are validated as running in prod.
 
 Techniques:
-1) Each UX story should have a cypress test.  Each UX task should have one or more test cases. 
+1) Each UX story should have a cypress test file in `cypress/...`.  Each UX task should have one or more test cases. 
 1) Run cypress in local headed mode to see it step through UI actions.  Very useful for complex debugging.
 
 # Devices
