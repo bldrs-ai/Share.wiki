@@ -1,13 +1,13 @@
-_**A good pull request is:**_
- - _**Focused: One holistic change.  Less is more**_
- - _**Clear: Well-factored, commented, no debugging, etc.**_
- - _**[Good commit messages](https://cbea.ms/git-commit/). "a commit message shows whether a developer is a good collaborator"**_
- - _**Tested: unit tests for API boundaries, mocks for services, integration tests for UX tasks**_
- - _**Demo: link example of feature or fix in Description**_
-
-## PR Lifecycle
 <img height=150 src=https://user-images.githubusercontent.com/2480879/227029782-10021474-6ea0-4222-ab41-7368d4053def.png>
 
+A good pull request is:
+ - Focused: One holistic change.  Less is more
+ - Clear: Well-factored, commented, no debugging
+ - Tested: unit tests for API boundaries, mocks for services, integration tests for UX tasks
+ - Summarized: A good description, with link to example of feature or fix
+ - [Good commit messages](https://cbea.ms/git-commit/). "a commit message shows whether a developer is a good collaborator"
+
+## Lifecycle
  1) PR Creator drives the process
  1) Use Draft PRs until ready for review.  If not ready, flip back to draft.  Close after 2 weeks
  1) PR Assignee is who is being asked to do the review.  Other reviewers may be added as cc's. See [Teams](https://github.com/orgs/bldrs-ai/teams) for reviewers.
@@ -18,12 +18,12 @@ _**A good pull request is:**_
  1) After approval PR creator merges if Admin
  1) Changes after approval not allowed except for small debug removal, comment improvement.
 
-## Live Demos
+### Live Demos
 Creating a PR will deploy on [Bldrs Netlify instance](https://app.netlify.com/sites/bldrs-share/deploys?filter=deploy+previews).
 
 Please include a targeted link to demo feature in PR Description.
 
-## Merging with Upstream
+### Merging with Upstream
 Quick reference for how to merge from upstream into your fork:
 
 ```
