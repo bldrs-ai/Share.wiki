@@ -1,4 +1,4 @@
-Viewing and Saving models hosted on GitHub.
+This is a guide to Viewing and Saving models hosted on GitHub.
 
 ## Hosting Your Model on GitHub
 
