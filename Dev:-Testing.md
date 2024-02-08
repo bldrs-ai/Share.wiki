@@ -24,3 +24,17 @@ Goal: test the system as a whole.
 Techniques:
 1) Each UX story should have a cypress test, so our functional requirements are validated as running in prod.
 1) Run cypress in local headed mode to see it step through UI actions.. Very useful for complex debugging.
+
+# Devices
+
+Current testing targets:
+- Browser: Chrome, Safari, Firefox, Brave
+- OS: OSX, Android, iOS
+
+APIs we use:
+- [WebGL](https://caniuse.com/?search=webgl)
+- [OPFS](https://caniuse.com/?search=opfs)
+
+From caniuse.com for "webgl" (Feb 2024):
+<img width="1102" alt="image" src="https://github.com/bldrs-ai/Share/assets/2480879/9de485c7-2331-4ecd-8aa4-448447384ac1">
+
