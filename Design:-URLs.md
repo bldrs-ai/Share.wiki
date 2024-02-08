@@ -1,4 +1,4 @@
-Share uses URLs to identify application state, so users can share exactly where they are in the app.
+Share uses URLs for precise link sharing of model and application state.
 
 We adopt a URL structure similar to Google Apps URL structure:
 ```
@@ -23,7 +23,7 @@ they are automatically navigated to the project logo:
 
 If the path refers to an IFC file the IFC.js loader is used to load the file path and display it.
 
-## Model
+# Model
 Models can be either local or remote.
 
 [[Hosting: Local]]:
@@ -38,7 +38,7 @@ Here, index.ifc is in the root serving (build) folder of the application, i.e. /
 http://host/share/v/gh/...
 ```
 
-#### GitHub Paths
+## GitHub Paths
 GitHub repos are referenced by **organization** and **repository** name, followed by **branch and version** information and “public” for something.  To begin with we’ll just support public main branch.
 
 ```
@@ -57,14 +57,27 @@ The segment “bldrs-ai/Share/main/public/index.ifc” triggers an HTTP fetch to
 http://raw.githubusercontent.com/bldrs-ai/Share/main/public/index.ifc
 ```
 
-## Element Reference
+## GitHub Versions
+
+This file:
+
+`https://github.com/OlegMoshkovich/Bldrs_Plaza/commits/main/IFC_STUDY.ifc`
+
+Has multiple versions, that can be referenced directly by git sha hash path:
+```
+v1 https://github.com/OlegMoshkovich/Bldrs_Plaza/blob/5f424a0869345649d78f819d365ea642c4789458/IFC_STUDY.ifc
+v2 https://github.com/OlegMoshkovich/Bldrs_Plaza/blob/4566a63cc29a0c7673db8ba992d597b16a671b87/IFC_STUDY.ifc
+...
+```
+
+# Element Reference
 Elements in IFC models are have unique IDs for each element in the building.  Adding an ID to the model gives an *Element Reference*.
 
 ```
 https://host/share/v/p/index.ifc/84
 ```
 
-### Element Path
+## Element Path
 Appending a sequence of Element IDs to the model path gives an *Element Path*.
 
 ```
@@ -78,7 +91,7 @@ https://host/share/v/p/index.ifc/84/103/138/160
 https://host/share/v/p/index.ifc/160
 ```
 
-## Search
+# Search
 Search params are anchored on a model or element path:
 
 ```
@@ -91,19 +104,6 @@ Raw GUIDs may be searched directly as query strings
 ```
 # The front box in the Bldrs logo:
 https://host/share/v/p/index.ifc?q=2IenVgx2bDVfGVjVGJn15E
-```
-
-## Versions
-
-This file:
-
-`https://github.com/OlegMoshkovich/Bldrs_Plaza/commits/main/IFC_STUDY.ifc`
-
-Has multiple versions, that can be referenced directly by git sha hash path:
-```
-v1 https://github.com/OlegMoshkovich/Bldrs_Plaza/blob/5f424a0869345649d78f819d365ea642c4789458/IFC_STUDY.ifc
-v2 https://github.com/OlegMoshkovich/Bldrs_Plaza/blob/4566a63cc29a0c7673db8ba992d597b16a671b87/IFC_STUDY.ifc
-...
 ```
 
 # State Tokens
