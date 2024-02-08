@@ -1,9 +1,8 @@
 Welcome to the Share wiki!
 
 ## Dev Guide
-- [[Dev: Planning]]
-- [[Dev: Contributing]], [[Dev: Issues]]
-- [[Dev: Pull Requests]], [[Dev: Style]]
+- [[Dev: Planning]], [[Dev: Contributing]], [[Dev: Issues]]
+- [[Dev: Style]], [[Dev: Testing]], [[Dev: Pull Requests]]
 - [[Dev: Server]]
 
 ## Hosting
