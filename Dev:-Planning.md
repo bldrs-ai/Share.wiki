@@ -4,6 +4,13 @@ We define our company's long-term, annual and quarterly goals using the [OKR](ht
 
 We further break down long-term goals into product goals defined in terms of product Epics, Stories & Tasks and then develop at the Story & Task level during 2-week Sprints.
 
+## Tools
+- Discussions in [Discord](https://discord.gg/9SxguBkFfQ)
+- General docs incl Requirements in Google Docs
+- UX is in Figma & Shortcut
+- High-level dev projects in Github [projects](https://github.com/orgs/bldrs-ai/projects?query=is%3Aopen&type=new)
+- Dev tasks & bugs in Github [issues](https://github.com/bldrs-ai/Share/issues)
+
 ## UX: Epics, Stories, Tasks
 
 ### Epic
