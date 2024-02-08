@@ -12,10 +12,7 @@ Import sort algorithm is:
 1) By source
  - `import Thing from 'sort-by-this'`
 2) Alphabetical, capital letters before lowercase
-3) Far to near
- - Node
- - Namespaced node, i.e. '@org/pkg'
- - (`../../`, then `../`) to most local (`./`)
+3) Group far to near: 'pkg', then '@org/pkg', then (`../../`, then `../`) to most local (`./`)
 4) Code before resources
  - JS/TS
  - JSON
