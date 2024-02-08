@@ -1,4 +1,4 @@
-How to open models hosted on GitHub using URL.
+Viewing and Saving models hosted on GitHub.
 
 ## Hosting Your Model on GitHub
 
