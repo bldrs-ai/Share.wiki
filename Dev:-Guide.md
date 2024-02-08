@@ -4,13 +4,6 @@ Bldrs is developing Share mostly in the open.  We're following a lifecycle like 
 
 User feedback -> summarized requirements -> Requirements -> UX (epics, stories, tasks) -> UX-to-GitHub issue mapping -> code and deployment
 
-## Workflow Tools: Discord, GDocs, Figma&Shortcut, Github
-  - Discussions in [Discord](https://discord.gg/apWHfDtkJs)
-  - General docs incl Requirements in Google Docs
-  - UX is in Figma & Shortcut
-  - High-level dev projects in Github [projects](https://github.com/orgs/bldrs-ai/projects?query=is%3Aopen&type=new)
-  - Dev tasks & bugs in Github [issues](https://github.com/bldrs-ai/Share/issues)
-
 ## Build & Include IFC files to publish
 Build the static serving directory, including any of your IFC files
 
