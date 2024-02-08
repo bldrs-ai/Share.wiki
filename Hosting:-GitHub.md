@@ -8,9 +8,11 @@ If you are new to git, create an account [here](https://github.com/signup?ref_ct
 1) Create a [new repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories)
 
 ## Model Upload
-Since January 2024, you can upload your models to GitHub on bldrs.ai.  Use the Open dialog (file icon) or just Drag-and-Drop your file onto the app and you'll be prompted with a Save dialog, where you can choose your Organization/Repository/Filename on GitHub.
+You can upload your models to GitHub in the Share app.
 
-If you're familiar with GitHub, you might also [upload your model directly](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository).
+Make sure your'e logged-in, then Use the Open dialog (file icon) or just Drag-and-Drop your file onto the app and you'll be prompted with a Save dialog, where you can choose your Organization/Repository/Filename on GitHub.
+
+Alternately, if you're familiar with GitHub, you might also [upload your model directly](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository).
 
 ## Viewing a GitHub Hosted Model
 1) Navigate to the GitHub repository, for example [here](https://github.com/Swiss-Property-AG/Turmfalke-Public)
