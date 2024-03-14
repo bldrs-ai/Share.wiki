@@ -25,6 +25,20 @@ Techniques:
 1) Each UX story should have a cypress test file in `cypress/...`.  Each UX task should have one or more test cases. 
 1) Run cypress in local headed mode to see it step through UI actions.  Very useful for complex debugging.
 
+### Screenshot tests
+We use cypress screenshot tests to record UI state to validate UX requirements after a sequence of actions.
+
+Tests were setup in [PR 1050](https://github.com/bldrs-ai/Share/pull/1050).
+
+To diagnose changes, first have `imagemagick` installed.
+
+Then run `git diff <screenshot filename>` when changes are detected to generate a visual diff.
+
+The diff will be saved in /tmp/diff.png, highlighting where changes have happened in browser display.
+
+<img width="600" alt="image" src="https://github.com/bldrs-ai/Share/assets/2480879/ee8f3198-203f-46fc-8757-c4befc12709d">
+
+
 # Devices
 
 Current testing targets:
