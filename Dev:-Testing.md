@@ -34,10 +34,10 @@ yarn cy-parallel
 ```
 ![image](https://github.com/bldrs-ai/Share/assets/2480879/8f0e7b4e-69bc-42d3-be53-343ae3f34582)
 
-### Screenshot tests
-We use percy screenshot tests to record UI state to validate UX requirements after a sequence of actions.
+### Snapshots - Percy
+We use the Percy extension for cypress to record UI state to validate UX requirements after a sequence of actions.
 
-Running percy tests is currently restricted to Bldrs staff.
+Running percy tests is currently restricted to Bldrs staff as it's a paid service.  Please ask if you'd like quota to run them.
 
 Results look like this, from a PR that yielded a new cypress percy snapshot:
 
