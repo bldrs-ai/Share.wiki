@@ -17,7 +17,7 @@ Key Mock files using Jest (our testing framework):
     - Auth
     - Network APIs, e.g. GitHub with Mock Service Workers (msw)
 
-## End-to-End/Integration Tests
+## End-to-End/Integration Tests - Cypress
 
 Goal: Ensure our functional requirements are validated as running in prod.
 
@@ -25,19 +25,23 @@ Techniques:
 1) Each UX story should have a cypress test file in `cypress/...`.  Each UX task should have one or more test cases. 
 1) Run cypress in local headed mode to see it step through UI actions.  Very useful for complex debugging.
 
+### Cypress Parallel
+Cypress tests are slow.  To speed up running them, we run many in parallel in subprocesses using a bash script, with an alias in our pkg scripts.
+
+This should speed up tests from many minutes to less than a minute.
+```
+yarn cy-parallel
+```
+![image](https://github.com/bldrs-ai/Share/assets/2480879/8f0e7b4e-69bc-42d3-be53-343ae3f34582)
+
 ### Screenshot tests
-We use cypress screenshot tests to record UI state to validate UX requirements after a sequence of actions.
+We use percy screenshot tests to record UI state to validate UX requirements after a sequence of actions.
 
-Tests were setup in [PR 1050](https://github.com/bldrs-ai/Share/pull/1050).
+Running percy tests is currently restricted to Bldrs staff.
 
-To diagnose changes, first have `imagemagick` installed.
+Results look like this, from a PR that yielded a new cypress percy snapshot:
 
-Then run `git diff <screenshot filename>` when changes are detected to generate a visual diff.
-
-The diff will be saved in /tmp/diff.png, highlighting where changes have happened in browser display.
-
-<img width="600" alt="image" src="https://github.com/bldrs-ai/Share/assets/2480879/ee8f3198-203f-46fc-8757-c4befc12709d">
-
+<img width="1470" alt="image" src="https://github.com/bldrs-ai/Share/assets/2480879/ef20e633-7dd0-43e7-b023-6ccc7ef1b83b">
 
 # Devices
 
