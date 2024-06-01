@@ -38,10 +38,10 @@ These should be named something that's likely to be unique on a full page render
 
 For example a Mui Button for OK would become:
 ```
-data-testid={'button-ok'}
+data-testid='button-ok'
 ```
 
 Our custom ControlButton component for Open would become:
 ```
-data-testid={'control-button-open'}
+data-testid='control-button-open'
 ```
