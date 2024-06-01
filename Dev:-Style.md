@@ -36,9 +36,12 @@ Source files should not have any test data in them except `data-testid` attribut
 
 These should be named something that's likely to be unique on a full page render, with CamelCase replaced by dash-separated names, from most general to most specific component, `data-testid={'<component name>-<middle name>-<detail name>'}`
 
+For example a Mui Button for OK would become:
+```
+data-testid={'button-ok'}
+```
 
-
-For example ControlButton for Open would become:
+Our custom ControlButton component for Open would become:
 ```
 data-testid={'control-button-open'}
 ```
