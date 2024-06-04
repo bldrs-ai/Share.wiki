@@ -10,14 +10,14 @@ See the [Bldrs .eslintrc.js config](https://github.com/bldrs-ai/Share/blob/main/
 ## Imports
 Import sort algorithm is, in order:
 1) By package source
- - `import SecondSortByThis from 'first-sort-by-this'`
-1) Within first-sort-by-this: code before resources
- - JS/TS
- - JSON
- - CSS
- - Icons
-1) Within first-sort-by-this: group far to near: 'pkg', then '@org/pkg', then (`../../`, then `../`) to most local (`./`)
-1) Within SecondSortbyThis: alphabetical, capital letters before lowercase
+  - `import SecondSortByThis from 'first-sort-by-this'`
+2) Within first-sort-by-this: code before resources
+  - JS/TS
+  - JSON
+  - CSS
+  - Icons
+3) Within first-sort-by-this: group far to near: 'pkg', then '@org/pkg', then (`../../`, then `../`) to most local (`./`)
+4) Within SecondSortbyThis: alphabetical, capital letters before lowercase
 
 For example:
 ```
