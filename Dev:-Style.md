@@ -8,9 +8,9 @@ See the [Bldrs .eslintrc.js config](https://github.com/bldrs-ai/Share/blob/main/
 - Inside React component sort: useStore, useState, useHook, local var, useEffect, return <>
 
 ## Imports
-Import sort algorithm is:
-1) By source
- - `import Thing from 'sort-by-this'`
+Import sort algorithm is, in order:
+1) By package source
+ - `import DontSortByThis from 'do-sort-by-this'`
 2) Alphabetical, capital letters before lowercase
 3) Group far to near: 'pkg', then '@org/pkg', then (`../../`, then `../`) to most local (`./`)
 4) Code before resources
