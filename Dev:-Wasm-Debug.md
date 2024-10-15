@@ -10,8 +10,7 @@ It is possible, using the latest [Chrome Canary](https://www.google.com/chrome/c
 
 3. Clone [conway](https://github.com/bldrs-ai/conway), [conway-web-ifc-adapter](https://github.com/bldrs-ai/conway-web-ifc-adapter), and [share](https://github.com/bldrs-ai/share)
 
-4. Install dependencies for the above and build. 
-
+4. Install dependencies for the above and build.
 
 ### Link Local Packages
 
@@ -23,6 +22,7 @@ We can link local packages to share, so when we make a change in conway (or spec
 
 ```
 yarn link
+yarn build
 yarn build-profile-conway_geom-web
 ```
 
