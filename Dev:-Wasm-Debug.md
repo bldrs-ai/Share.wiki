@@ -21,6 +21,7 @@ We can link local packages to share, so when we make a change in conway (or spec
 
 ```
 yarn link
+yarn build-profile-conway_geom-web
 ```
 
 6. From the conway-web-ifc-adapter root:
