@@ -30,6 +30,7 @@ yarn build-profile-conway_geom-web
 
 ```
 yarn link @bldrs-ai/conway
+yarn build
 yarn link
 ```
 
