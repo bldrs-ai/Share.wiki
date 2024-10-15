@@ -8,6 +8,7 @@ Welcome to the Share wiki!
 - [[Dev: Contributing]], [[Dev: Issues]]
 - [[Dev: Style]], [[Dev: Testing]], [[Dev: Pull Requests]]
 - [[Dev: Server]]
+- [[Dev: Debugging]]
 
 ## Hosting
 - [[Hosting: GitHub]]
