@@ -42,3 +42,6 @@ Now that the packages are linked, navigate to share in Chrome Canary and open de
 
 <img width="1724" alt="Screenshot 2024-10-15 at 3 11 17 PM" src="https://github.com/user-attachments/assets/c92848f2-b487-413c-b07b-0fddf07fe75b">
 
+
+You can run `yarn unlink` in the conway and conway-web-ifc-adapter repos when you are finished to point back to the installed npm packages in share.
+
