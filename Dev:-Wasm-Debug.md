@@ -17,6 +17,8 @@ It is possible, using the latest [Chrome Canary](https://www.google.com/chrome/c
 
 We can link local packages to share, so when we make a change in conway (or specifically conway-geom) and build share, we can set breakpoints and view runtime variable values in our C++ source. 
 
+`yarn link` basically advertises that the package listed in package.json is available locally, for any other package that wants to use it, and a corresponding `yarn link <that package>` will then use it instead of downloading.
+
 5. From the conway root:
 
 ```
