@@ -20,10 +20,10 @@ The website is mostly a static page, served on Netlify, which has server-side su
 # Detailed Design
 ## URL Structure
 
-See the full [[Design: URLs]] specification.
+See [[Design: URLs]]
 
 ## Privacy
-See [Share: Privacy Design](https://docs.google.com/document/d/1JnX7D9cIXdlBd1LfWi3PW9wBAPeNI4tIlI_FVkELCS4/edit#)
+See [[Design: Privacy]]
 
 ## Authentication
 Share uses [Auth0](https://auth0.com/) for third-party auth to GitHub and possibly other providers like Google, DropBox, etc..
