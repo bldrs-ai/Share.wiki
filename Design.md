@@ -1,5 +1,27 @@
 Share is a [Single Page Application](https://en.wikipedia.org/wiki/Single-page_application) written in [HTML](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics), [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS), [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)(es6+) and [JSX](https://reactjs.org/docs/introducing-jsx.html).
 
+# Overall Design
+Here are the primary directories of the share codebase:
+```
+src
+  /Components    # React components, e.g. Nav, Notes, Search, Versions
+  /Containers    # Major component groupings, e.g. CadView
+  /OPFS          # local model storage
+  /loader        # Loaders for different filetypes
+  /net/github    # Backend support for Notes->Issues, repository access
+  /store         # Zustand UI state
+```
+
+## OPFS
+We use the browser's APIS for WebWorkers and the OPFS to download and store model files to a local filesystem maintained by the browser (and inaccessible to other programs on your system).
+
+# Architecture Principles
+
+## Error Handling
+We have a mixed error handling system, but are moving towards more uniform boundaries:
+  - WebWorkers should either handle an error to get a clean useful result object as intended, or bubble/throw errors up to the uniform `onerror` handler for the caller main thread to handle at the thread invocation area or in a reject handler of a promise.
+  - React components should subclass from an AbstractComponent (TBD) that ensures a component mount/error/re-init lifecycle.
+
 # Frameworks
 Share uses the [React](https://reactjs.org/) component framework and [MUI Component Library](https://mui.com/).
 
