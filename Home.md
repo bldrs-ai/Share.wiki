@@ -12,6 +12,7 @@ git clone https://github.com/bldrs-ai/Share
 yarn install
 yarn build
 yarn test
+yarn serve # Server running http://localhost:8080/
 ```
 
 - [[Dev: Contributing]], [[Dev: Issues]]
