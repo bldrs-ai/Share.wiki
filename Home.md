@@ -5,6 +5,15 @@ Welcome to the Share wiki!
 - Third party [[Design: Apps]]
 
 ## Dev Guide
+
+### Getting Started
+```
+git clone https://github.com/bldrs-ai/Share
+yarn install
+yarn build
+yarn test
+```
+
 - [[Dev: Contributing]], [[Dev: Issues]]
 - [[Dev: Style]], [[Dev: Testing]], [[Dev: Pull Requests]]
 - [[Dev: Server]]
