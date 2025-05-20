@@ -1,6 +1,7 @@
 Welcome to the Share wiki!
 
 ## Design
+- [Design - Overview](Design)
 - [[Design: Components]], [[Design: URLs]]
 - Third party [[Design: Apps]]
 
