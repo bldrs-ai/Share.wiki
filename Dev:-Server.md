@@ -15,3 +15,13 @@ And also set these:
 |----|--------------|-----------|
 |`OAUTH2_CLIENT_ID`|ask team|required for production, but not present in config for security|
 |`MINIFY`|`false`|Optional.  Turn off to simplify symbol maps|
+
+
+# Local HTTPS
+To run HTTPS, in order to enable SharedArrayBuffer support for multithreaded builds, run:
+
+```
+yarn serve-prod-https
+```
+
+Share embeds a self signed SSL certificate. When you load the page in the browser, you must trust this certificate or generate your own and put it inside the tools/esbuild/certificate folder. 
