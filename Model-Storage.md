@@ -1,6 +1,22 @@
-# Model Storage
+# Model Format
+Share supports IFC and STEP natively, including IFC properties and Property Sets and STEP assemblies.
 
-## In-App / OPFS
+However, while Share has the fastest IFC&STEP loader, we have an optimized serving format that we compute and for usage whenever possible.
+
+## IFC -> GLB Properties
+
+In-Model:
+1. Geometry
+2. Properties
+3. Property Sets
+
+# Metadata
+1. Comments/BCF
+2. Placemarks
+
+# Storage Systems
+
+## OPFS (In-App)
 
 ### 1) Main model storage
 The model is stored as below, and there are some temporary files as we're writing it.
