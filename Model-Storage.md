@@ -13,6 +13,7 @@ In-Model:
 # Metadata
 1. Comments/BCF
 2. Placemarks
+3. Versions
 
 # Storage Systems
 
