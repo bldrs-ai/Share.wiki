@@ -32,6 +32,9 @@ Examples:
 # Run all Component specs
 yarn test-flows src/Components
 
+# Run selected dirs
+yarn test-flows src/Components/{Open,Share,Versions}
+
 # Run a single spec
 yarn test-flows src/Components/Search/Search.spec.ts
 
