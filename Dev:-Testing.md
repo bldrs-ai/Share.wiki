@@ -26,8 +26,25 @@ Techniques:
   - E.g. `src/Components/About.jsx` has `src/Components/About.jsx`
 1) Run playwright in local headed mode to see it step through UI actions.  Very useful for complex debugging.
 
+Examples:
+
+```
+# Run all Component specs
+yarn test-flows src/Components
+
+# Run a single spec
+yarn test-flows src/Components/Search/Search.spec.ts
+
+# Headed
+yarn test-flows src/Components/Search/Search.spec.ts --ui
+```
+
 ### Screenshots
 Playwright has an expression `await expect(page).toHaveScreenshot('about.png')`.  These are stored as files in the same directory as the .spec and are committed as part of the PR that changes the test.
+
+Update screenshots:
+
+```yarn test-flows src/Components/Search/Search.spec.ts --update-snapshots```
 
 # Devices
 
