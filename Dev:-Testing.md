@@ -1,4 +1,4 @@
-We use 2 main kinds of tests:
+We use 2 main kinds of tests, Unit and Integration/End-To-End
 
 ## Unit Tests
 
@@ -17,31 +17,17 @@ Key Mock files using Jest (our testing framework):
     - Auth
     - Network APIs, e.g. GitHub with Mock Service Workers (msw)
 
-## End-to-End/Integration Tests - Cypress
+## Integration/End-To-End Tests - Playwright
 
-Goal: Ensure our functional requirements are validated as running in prod.
+Goal: Ensure full user flows and functional requirements are validated as running in prod.
 
 Techniques:
-1) Each UX story should have a cypress test file in `cypress/...`.  Each UX task should have one or more test cases. 
-1) Run cypress in local headed mode to see it step through UI actions.  Very useful for complex debugging.
+1) Each [UX story](https://github.com/bldrs-ai/Share/issues?q=is%3Aissue%20state%3Aopen%20label%3Astory) should have a `.spec.{ts,js}` test file alongside its implementing file.  Each UX task should have one or more test cases.
+  - E.g. `src/Components/About.jsx` has `src/Components/About.jsx`
+1) Run playwright in local headed mode to see it step through UI actions.  Very useful for complex debugging.
 
-### Cypress Parallel
-Cypress tests are slow.  To speed up running them, we run many in parallel in subprocesses using a bash script, with an alias in our pkg scripts.
-
-This should speed up tests from many minutes to less than a minute.
-```
-yarn cy-parallel
-```
-![image](https://github.com/bldrs-ai/Share/assets/2480879/8f0e7b4e-69bc-42d3-be53-343ae3f34582)
-
-### Snapshots - Percy
-We use the Percy extension for cypress to record UI state to validate UX requirements after a sequence of actions.
-
-Running percy tests is currently restricted to Bldrs staff as it's a paid service.  Please ask if you'd like quota to run them.
-
-Results look like this, from a PR that yielded a new cypress percy snapshot:
-
-<img width="1470" alt="image" src="https://github.com/bldrs-ai/Share/assets/2480879/ef20e633-7dd0-43e7-b023-6ccc7ef1b83b">
+### Screenshots
+Playwright has an expression `await expect(page).toHaveScreenshot('about.png')`.  These are stored as files in the same directory as the .spec and are committed as part of the PR that changes the test.
 
 # Devices
 
