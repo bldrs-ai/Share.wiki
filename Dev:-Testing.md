@@ -2,7 +2,7 @@ We use 2 main kinds of tests, Unit and Integration/End-To-End
 
 ## Unit Tests
 
-Goal: test the code in a PR in isolation.
+Goal: Test small parts of code in isolation.  This helps develops strong API contracts and ensure functionality, especially of pure functions and up the complexity ladder towards React components and their composition into containers.  Full flows across the entire app should be handled by Integration tests (next section).
 
 Techniques:
 1) For new files, or files without a unit test, setup `.test.js` or `.test.jsx` files even if you don't add any unit tests.  But you should add some unit tests ;). I.e. just always do unit tests.. we need a place to put test fixes when we find them.
