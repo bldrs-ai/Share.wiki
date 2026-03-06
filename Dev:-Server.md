@@ -26,12 +26,4 @@ yarn serve-prod-https
 
 Share embeds a self signed SSL certificate. When you load the page in the browser, you must trust this certificate or generate your own and put it inside the tools/esbuild/certificate folder. 
 
-You can generate the certificate with the following:
-
-```
-openssl req -x509 -nodes -days 365 \
-  -newkey rsa:2048 \
-  -keyout server.key \
-  -out server.crt \
-  -subj "/C=US/ST=Local/L=Local/O=LocalDev/CN=localhost"
-```
+Further instructions: https://github.com/bldrs-ai/Share/tree/main/tools/esbuild/certificates
