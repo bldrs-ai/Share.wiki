@@ -79,5 +79,5 @@ First, we inspect the URL in src/BaseRoutes and src/ShareRoutes.
 Further scene setup is handled after the IFCjs load, including setting click listeners [here](
 https://github.com/bldrs-ai/Share/blob/2d23baf/src/Containers/CadView.jsx#L228)
 
-## File download, OPFS, proxying
-See detailed design in this issue: [Load Model and OPFS](https://github.com/bldrs-ai/Share/issues/1237)
+## File download, OPFS, model hosting
+See [[Design: Model Hosting]] for how the SPA fetches GitHub-hosted models, the history of the retired `rawgit.bldrs.dev` proxy, and the current direct-from-browser architecture.
