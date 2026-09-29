@@ -91,6 +91,22 @@ https://host/share/v/p/index.ifc/84/103/138/160
 https://host/share/v/p/index.ifc/160
 ```
 
+## STEP Occurrence Path
+In a STEP assembly, one part may be placed many times, and every placement shares the part's IDs.  So the path for a STEP selection is the root's ID followed by the placement's *occurrence path*: the NAUO (assembly usage) IDs from the root down to it, plus the solid's own ID when one named body of a multi-body part is selected.  This selects exactly one placement, not every reuse of the part:
+
+```
+https://host/share/v/p/index.step/344/400/405/410/415
+```
+
+See [step-occurrence-selection](https://github.com/bldrs-ai/Share/blob/main/design/new/step-occurrence-selection.md).
+
+## Multi-Selection
+The path carries one element, so a selection of several (shift-click in the NavTree or the scene) keeps its first element in the path and lists all of them in the `sel` state token (below):
+
+```
+https://host/share/v/p/index.ifc/81/621#sel:e621,e396
+```
+
 # Search
 Search params are anchored on a model or element path:
 
@@ -107,26 +123,38 @@ https://host/share/v/p/index.ifc?q=2IenVgx2bDVfGVjVGJn15E
 ```
 
 # State Tokens
-Share maintains navigation state in the URL.
+Share maintains navigation and view state in the URL hash, as a list of tokens.
 
 ## Syntax
 ```
-::  param separator
+;   token separator
 :   label-value separator
 ,   list of values separator
 =   named value assignment
 
 e.g.
-https://host/share/v/p/index.ifc#c:1,2,3::p:x=1.234,z=2.345
+https://host/share/v/p/index.ifc#c:1,2,3,4,5,6;cp:y=1.234,z=2.345
 ```
+A token with no value, e.g. `n:`, marks a panel or dialog as open.
 
 ## Feature State Tokens
-Each feature that controls navigation stores its state with a unique prefix.  Current prefixes are:
+Each feature stores its state with a unique prefix.  Current prefixes are:
 ```
-"c": camera
-"i": issues
-"m": placemark
-"p": cut-plane
+"c":       camera
+"cp":      cut planes
+"d":       display: colors, wireframe, residency, and what's hidden or isolated
+"sel":     multi-selection
+"m":       placemark
+"i":       notes (and the open note's ID)
+"ic":      note comment
+"n":       navigation tree open
+"p":       properties panel open
+"s":       search bar open
+"v":       versions panel open
+"open":    open-model dialog open
+"share":   share dialog open
+"apps":    apps drawer open
+"about", "help", "login", "bot", "imagine": those dialogs open
 ```
 
 ### Camera Token
@@ -135,12 +163,53 @@ The camera token encodes the camera position and the target look at position, e.
 https://bldrs.ai/share/v/p/index.ifc#c:-111.37,14.94,90.63,-43.48,15.73,-4.34
 ```
 
-### Issue Token
-The issue token encodes the currently active Note, which should be displayed next to the scene, e.g.:
+### Cut-Plane Token
+The cut-plane token encodes the currently active cut planes, which reveal cross-sections of the model, e.g.:
+```
+https://bldrs.ai/share/v/p/index.ifc#cp:y=-5.28,z=5.515
+```
+Each cut-plane may be active independent of the others, so a coordinate order is insufficient and the name of the plane must be present to disambiguate.
+
+### Display Token
+The display token carries what the Display menu sets and what's hidden or isolated.  Only what differs from the model's defaults is written, so a model in its default display has no token at all.
+```
+#d:color=src              the model in its source colors (default: auto-colored)
+#d:wire=1                 wireframe
+#d:res=40.memory          40% resident, memory-budget priority
+#d:hide=e1234+e5678       two elements hidden
+#d:show=nUpper%20Jaw/facc a part the loader hides by default, shown
+#d:iso=o400.405.410.415   one STEP occurrence isolated
+#d:color=src,hide=e12,iso=e34
+```
+`hide`, `show` and `iso` each take a `+`-separated list of *element refs*, a vocabulary shared across model formats:
+```
+e<id>             an element by ID: IFC elements, STEP products and assembly rows
+o<id>.<id>…       a STEP occurrence, by its occurrence path (+ solid ID), as in the
+                  STEP Occurrence Path above
+n<name>/<name>…   a node of a scene-graph format (ADF, OBJ, GLB, …) by its
+                  navigation-tree names below the model root.  Their IDs are
+                  assigned in load order, so names are used.  Names are
+                  percent-escaped; same-named siblings are numbered with `~2`,
+                  `~3`…, and an unnamed node is `~1`.
+```
+Hidden state is written as a difference from the model's defaults, following the tree: hiding an element hides what's inside it, so hiding a tooth is written as just the tooth, and `show` brings back something hidden by default (such as ADF's landmark curves).  A link with no `hide`, `show` or `iso` leaves visibility as the model loads it.  Past about 1.5 kB the visibility terms are left out, and the Share dialog says so.
+
+See [model-display-controls §6](https://github.com/bldrs-ai/Share/blob/main/design/new/model-display-controls.md).
+
+### Selection Token
+A multi-selection lists every selected element, in the same element refs:
+```
+https://bldrs.ai/share/v/p/index.ifc/81/621#sel:e621,e396
+https://bldrs.ai/share/v/gh/bldrs-ai/test-models/main/adf/PM.adf#sel:nUpper%20Jaw/teeth/Tooth_07,nUpper%20Jaw/teeth/Tooth_08
+```
+It's written only for two or more elements; a single selection is the element path.  The path keeps the first element, so a link still opens with something selected where the token is dropped (past about 1.5 kB) or doesn't resolve.
+
+### Notes Token
+The notes token opens the Notes panel, and names the active note, e.g.:
 ```
 https://bldrs.ai/share/v/p/index.ifc#i:1234
 ```
-In the current implementation, this issue is also backed by a GitHub issue with the same ID.
+In the current implementation, this note is also backed by a GitHub issue with the same ID.
 
 ### Placemark Token
 The placemark token encodes the `x,y,z` location of a place in the scene, marked by an in-scene icon:
@@ -148,18 +217,6 @@ The placemark token encodes the `x,y,z` location of a place in the scene, marked
 https://bldrs.ai/share/v/p/index.ifc#m:1.1,2.2,3.3
 ```
 There maybe be many placemarks in the scene, but only 1 currently active. The currently active placemark will have a visually emphasized icon.  The default icon for the rest will be visually present, but deemphasized.
-
-#### Possible extensions:
-TODO(pablo)...
-- Maybe multiple active tokens in a single URL?
-- Maybe optional text label, e.g. `m:1,2,3,Hello%20World`
-
-### Cut-Plane Token
-The cut-plane token encodes the currently active cut planes, which reveal cross-sections of the model, e.g.:
-```
-https://bldrs.ai/share/v/p/index.ifc#p:y=-5.28,z=5.515
-```
-Each cut-plane may be active independent of the others, so a coordinate order is insufficient and the name of the plane must be present to disambiguate.
 
 ## Application State Tokens
 [Embedded applications](https://github.com/bldrs-ai/Share/wiki/Design:-Apps) should use a State Token to refer to their state.  State Tokens are required for *Cross-session persistence*.
